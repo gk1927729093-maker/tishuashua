@@ -1,0 +1,16 @@
+{
+  "name": "tishuashua-tools",
+  "private": true,
+  "description": "题刷刷界面验收与图标工具",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node scripts/revision36_core_test.cjs",
+    "test:website": "node scripts/website_smoke_test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

@@ -1,0 +1,2 @@
+# 仅 scripts/make_color_docx.py 重新生成 Word 样例时需要。
+python-docx==1.2.0

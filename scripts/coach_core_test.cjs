@@ -1,0 +1,54 @@
+// 排程使用合成题号和固定日期，不读本地题库。
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+(async()=>{
+  const source=fs.readFileSync(path.resolve(__dirname,'../static/coach-core.js'));
+  const {timeWindow,composeDay}=await import('data:text/javascript;base64,'+source.toString('base64'));
+  const day='2026-12-30',choice={day,base:121,cap:600};
+  assert.equal(timeWindow(45,150,choice,day),571);
+  assert.equal(timeWindow(45,150,choice,'2026-12-31'),2550);
+  assert.equal(timeWindow(45,900,choice,day),0);
+  assert.equal(timeWindow(45,0,{...choice,cap:43201},day),2700);
+  assert.equal(timeWindow(45,3000,null,day),0);
+  const singles=n=>Array.from({length:n},(_,i)=>[i+1]);
+  const base={units:singles(16),wrong:{1:3,2:4},done:[1,2,3,4,5,6],doubt:[3],due:[1],today:[6],seconds:30};
+  const ids=(plan,k)=>plan.tasks.find(t=>t.kind===k)?.ids||[];
+  let r=composeDay(base,61,{focus:'coverage'});
+  assert.equal(ids(r,'fresh').length,2);
+  r=composeDay(base,61,{focus:'mistakes'});
+  assert.deepEqual(ids(r,'weak'),[1,3]);
+  r=composeDay(base,61,{night:[2],focus:'coverage'});
+  assert.deepEqual(ids(r,'night'),[2]);
+  assert.deepEqual(ids(r,'fresh'),[7]);
+  r=composeDay(base,3600,{night:[2],passed:[5],pending:[3,8],traps:[1]});
+  assert.deepEqual(ids(r,'recall'),[3,8]);
+  assert.deepEqual(ids(r,'spot'),[4]);
+  assert.deepEqual(ids(r,'weak'),[1]);
+  const all=r.tasks.flatMap(t=>t.ids);
+  assert.equal(new Set(all).size,14);
+  assert.ok(!all.includes(6)&&!all.includes(5));
+  const material={...base,units:[[1,2,3],[4],[5,6,7],[8,9],[9],[10,11,12]],today:[6]};
+  r=composeDay(material,62);
+  assert.equal(r.oversize,6);
+  assert.equal(r.excluded,1);
+  assert.deepEqual(ids(r,'fresh'),[8,9]);
+  r=composeDay(material,1000,{night:[1,3],pending:[8,10]});
+  assert.deepEqual(ids(r,'night'),[1,3]);
+  assert.deepEqual(ids(r,'recall'),[8,10]);
+  assert.equal(r.excluded,5);
+  for(let n=0;n<270;n++){
+    const q={...base,units:[[1],[2],[3],[4,5],[6,7],[8,9],[10],[11,12,13],[14,15,16]],seconds:n%11};
+    const result=composeDay(q,n,{night:[2],pending:[3]});
+    const list=result.tasks.flatMap(x=>x.ids);
+    assert.ok(result.seconds<=n&&result.seconds>=0);
+    assert.equal(result.seconds,list.length*result.speed);
+    assert.equal(list.length,new Set(list).size);
+    assert.equal(list.length+result.deferred,14);
+    assert.ok(q.units.every(g=>g.every(id=>list.includes(id))||g.every(id=>!list.includes(id))));
+  }
+  const q={...base,units:singles(100000)};
+  const now=performance.now();
+  r=composeDay(q,7200);
+  assert.equal(r.seconds,7200);
+  assert.equal(r.deferred,100000-1-240);
+  console.log('临时时长、加权、整篇、隔日、去重及 270 组边界通过。十万题单次排程 '+Math.round(performance.now()-now)+' ms');
+})().catch(e=>{console.error(e);process.exitCode=1});

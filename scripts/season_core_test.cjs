@@ -1,0 +1,55 @@
+// 在固定的本地日期和合成题号上验证分组、日计划和短时冲刺。
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+(async()=>{
+  const source=fs.readFileSync(path.resolve(__dirname,'../static/season-core.js'));
+  const {portions,schedule,allocate,daysTo,quickSubject,dailyTime}=await import('data:text/javascript;base64,'+source.toString('base64'));
+  const singles=n=>Array.from({length:n},(_,i)=>[i+1]);
+  const groups=portions(singles(1834),50,new Set(singles(100).flat()));
+  assert.equal(groups.length,35);assert.equal(groups.at(-1).length,34);
+  assert.deepEqual(groups.flat(),singles(1834).slice(100).flat());
+  assert.deepEqual(portions([[1],[2,3,4],[5],[6,7]],2),[[1],[2,3,4],[5],[6,7]]);
+  assert.equal(daysTo('2027-01-09','2026-12-30'),10);
+  const q={units:singles(800),wrong:{},doubt:[],due:[],done:[],today:[],seconds:25};
+  assert.equal(schedule(q,45,10,2).target,100);
+  assert.equal(schedule(q,45,9,2).target,115);
+  assert.equal(schedule(q,15,10,2).added,36);
+  const partial={...q,done:[1,2,3],today:[1,2,3],fresh_today:3,wrong:{3:1}};
+  const rem=schedule(partial,45,10,2);
+  assert.equal(rem.target,97);assert.equal(rem.added,97);assert(!rem.ids.includes(3));
+  assert.deepEqual(schedule({...partial,units:[[1],[2],[3]]},5).ids,[]);
+  const sprint=schedule({...q,units:[[2],[4,8,9],[1,3],[5]],done:[4,8,9],wrong:{4:2},doubt:[4,2],due:[4]},1,1,0,true);
+  assert.deepEqual(sprint.ids,[4,8,9]);assert.equal(sprint.over,true);
+  const subjects=[20,15,10].map((target,i)=>({id:i,days:i+2,target,risk:.25}));
+  assert.deepEqual(allocate(subjects,45).map(p=>p.minutes),[20,15,10]);
+  assert.deepEqual(allocate(subjects.reverse(),15).map(p=>p.minutes),[15,0,0]);
+  for(let n=1;n<720;n++)assert.equal(allocate(subjects,n).reduce((s,p)=>s+p.minutes,0),n);
+  const banks=[1,2,3,4].map(id=>({id,question_count:id===4?0:100}));
+  const active=[{id:2},{id:1}];
+  assert.equal(quickSubject(banks,active,null,'3').id,2);
+  assert.equal(quickSubject(banks,active,'1','3').id,1);
+  assert.equal(quickSubject(banks,active,'4','3').id,2);
+  assert.equal(quickSubject(banks,[],null,'3').id,3);
+  assert.equal(quickSubject(banks,[],'2','3').id,2);
+  assert.equal(quickSubject(banks,[],'99','4').id,1);
+  assert.equal(quickSubject([],[],null,0),undefined);
+  const time={by_bank:{0:1200000},seconds:60};
+  const today=dailyTime(45,time,subjects);
+  assert.equal(today.used,1200);assert.equal(today.left,1500);assert.equal(today.capacity,25);
+  assert.deepEqual(today.tasks.map(t=>t.seconds),[0,900,600]);
+  assert.deepEqual(dailyTime(45,time,subjects),today);
+  assert.equal(dailyTime(45,{...time,seconds:90}).capacity,16);
+  assert.equal(dailyTime(50,{...time,seconds:90}).capacity,20);
+  assert.equal(dailyTime(45,{by_bank:{0:9600,2:11400}}).left,2679);
+  assert.equal(dailyTime(45,{by_bank:{}}).left,2700);
+  assert.equal(dailyTime(15,time).left,0);
+  const article={...q,units:[[1,2,3],[4],[5,6]],seconds:30};
+  assert.deepEqual(schedule(article,0).ids,[]);
+  assert.deepEqual(schedule(article,1).ids,[1,2,3]);
+  assert.deepEqual(schedule(article,2.5).ids,[1,2,3,4]);
+  for(let n=1;n<720;n++){
+    const {left,tasks}=dailyTime(n,{by_bank:{0:301099,2:603991,9:735808}},subjects);
+    assert.equal(tasks.reduce((sum,t)=>sum+t.seconds,0),left);
+    assert(tasks.every(t=>Number.isInteger(t.seconds)&&t.seconds>=0));
+  }
+  console.log('快练选科、时间抵扣、跨日恢复、分段、整篇、去重和三科 719 组时长均通过。');
+})().catch(e=>{console.error(e);process.exitCode=1});
