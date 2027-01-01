@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>题刷刷 v3.6.0 使用指南</title>
+<style>
+:root{--base:#f2f5f9;--paper:#fff;--text:#172035;--soft:#53617b;--blue:#1461d6;--pill:#e8f1ff;--sky:#dcefff}
+@media(prefers-color-scheme:dark){:root{--base:#0b1019;--paper:#161e2b;--text:#f0f5ff;--soft:#b5c1d8;--blue:#86baff;--pill:#1d3554;--sky:#123552}}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(150deg,var(--sky),transparent 530px),var(--base);color:var(--text);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main{margin:auto;width:min(1120px,92vw);padding:60px 0 44px}
+a{color:var(--blue);text-decoration:none}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:6px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(34px,5vw,55px);letter-spacing:-.045em;line-height:1.24;margin:14px 0 20px}
+h2{margin:36px 0 16px;font-size:26px}
+h3{font-size:21px;margin:12px 0 6px}
+p,li{max-width:50em;color:var(--soft)}
+header p{margin-bottom:13px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+nav a,header span,.tag{background:var(--pill);color:var(--blue);padding:7px 15px;border-radius:25px;font-size:14px;font-weight:600}
+nav a{background:var(--paper)}
+article,.card{border-radius:28px;background:var(--paper);padding:26px;box-shadow:0 6px 24px #28395507}
+.card p+p{margin-top:9px}
+article{display:grid;gap:19px;align-items:center;grid-template-columns:minmax(140px,40%) minmax(0,1fr)}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article img{display:block;width:100%;height:auto;border-radius:19px}
+article p{font-size:15px}
+.tag{display:inline-block;padding:3px 10px;font-size:12px}
+code{overflow-wrap:anywhere;font-size:13px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:10px}
+footer{padding:22px 4px;font-size:13px;color:var(--soft)}
+@media(max-width:935px){.gallery{grid-template-columns:1fr}article{grid-template-columns:minmax(115px,30%) 1fr;gap:16px;padding:19px}main{padding-top:34px}}
+@media(max-width:460px){article{padding:15px;gap:13px}.card{padding:22px}article p{font-size:14px}h3{font-size:18px}article img{border-radius:13px}.gallery{gap:12px}}
+@media print{body{background:white;color:#161e2b}main{width:100%;padding:0}nav{display:none}article,.card{break-inside:avoid;box-shadow:none;border:1px solid #dde3ed}article{grid-template-columns:112px 1fr}}
+</style>
+</head>
+<body>
+<main>
+<header id="top">
+<span>题刷刷 · Android v3.6.0</span>
+<h1>按自己的进度，<br>排好下一次练习。</h1>
+<p>打开一份题库，先看考前还来得及练多少题。切换题组可以留住进度，临考前还能把容易出错的内容收进一页。</p>
+<nav aria-label="指南章节"><a href="#install">覆盖安装</a><a href="#learn">功能图解</a><a href="#notes">数据说明</a><a href="https://akun.uno/tishuashua#download">前往官网</a></nav>
+</header>
+<h2 id="install">升级到 v3.6.0</h2>
+<div class="card"><p><strong>直接覆盖安装，请保留原应用和错题本。</strong>先确认正在提交的答案已保存，打开同目录的安装包，或从<a href="https://akun.uno/tishuashua/releases/27/android.apk">官网下载 APK</a>。在 Android 安装界面选择更新。出现签名冲突时先检查来源与旧版签名，避免丢失资料。</p>
+<p>支持 Android 7.0 及以上 ARM64 设备。本次为强制更新。v2.5.2、v3.0.0 和 v3.0.1 均须升级。打开「我的」检查更新，确认当前为 v3.6.0。</p></div>
+<p><a href="screenshots/强制更新.png">查看旧版收到的强制更新提示</a></p>
+<h2 id="learn">从题库详情开始</h2>
+<div class="gallery">
+<article><a href="screenshots/题库详情.png"><img src="screenshots/题库详情.png" alt="题库详情界面" width="1080" height="2340"></a><div><span class="tag">01　题库详情</span><h3>同一题库，保留多组进度</h3><p>新开练习时，原题序和未提交答案会留在「多组进度」。随机练习先抽取指定数量，再按单选、多选等题型分组。原有练习的顺序保持不变。</p></div></article>
+<article><a href="screenshots/考前推演.png"><img src="screenshots/考前推演.png" alt="考前推演界面" width="1080" height="2340"></a><div><span class="tag">02　考前推演</span><h3>每天练多少题？</h3><p>选择考试日期和每天可用的分钟数，可以空出一天。核对时间缺口后应用到「今日备考」。下次打开时，App 会按实际进度重新安排。</p></div></article>
+<article><a href="screenshots/考点对照.png"><img src="screenshots/考点对照.png" alt="考点对照界面" width="1080" height="2340"></a><div><span class="tag">03　考点对照</span><h3>同一考点，换道题试试</h3><p>检索考点或题干，找出薄弱考点。打开原题对照限定条件，或直接选「换题复测」。优先选没练过的题，每次最多 3 题。</p></div></article>
+<article><a href="screenshots/考前最后一页.png"><img src="screenshots/考前最后一页.png" alt="考前最后一页界面" width="1080" height="2340"></a><div><span class="tag">04　考前最后一页</span><h3>只看最需要回顾的题</h3><p>高频错题、存疑题和薄弱考点集中在一页，最多选 10 题。点「遮住答案」后再复制提纲，可以留下不带答案的自测版。</p></div></article>
+<article><a href="screenshots/英语专项.png"><img src="screenshots/英语专项.png" alt="英语专项界面" width="1080" height="2340"></a><div><span class="tag">05　英语专项</span><h3>从原题进入逐句精听</h3><p>选择一篇带英文材料的试题。可以从原文定位证据句，或选择自己想练习的句子。生词本按题库分别保存。</p></div></article>
+<article><a href="screenshots/原文与精听.png"><img src="screenshots/原文与精听.png" alt="原文与精听界面" width="1080" height="2340"></a><div><span class="tag">06　原文与精听</span><h3>边听边写，核对漏词</h3><p>点按生词并保存例句。点「听写本句」后原文会隐藏，再点「朗读本句」。写好后核对漏词和拼写。标为可能的证据句需要自己确认。</p></div></article>
+</div>
+<h2 id="notes">这些记录会保存在哪里？</h2>
+<div class="card">
+<p>当前练习和背题断点继续使用原有的学习同步。其余题组、用时统计、换题结果、证据句和生词保存在本机当前学习空间。更换手机前请保留旧设备数据。</p>
+<p>在「统计」中查看练习、背题、复测和模考的独立用时。打开面板或切到后台会暂停前台计时，模考截止时间继续计算。</p>
+<p>同考点换题只记录复测结果。未作答的题仍然单独补练，正式答错的题按原有规则进入错题本。</p>
+</div>
+<h2>常见问题</h2>
+<div class="card">
+<details><summary>考前推演和实际用时为什么会不同？</summary><p>推演包含今天和考试当天。每个题型有 3 次以上有效作答后按其中位用时估算，否则按本科近期速度或默认每题 30 秒。原文材料整组安排，未来出现的新错题、休息和背题时间不在估算内。</p></details>
+<details><summary>为什么有些题不能换题复测？</summary><p>考点优先采用题库标签，缺少时按原文规则提取。只有同一考点下存在不同题干的其他原题时，才能换题复测。只按章节归类的题不会混在一起复测。</p></details>
+<details><summary>手机无法朗读怎么办？</summary><p>可在手机系统设置中检查离线语音包，或在精听面板选择自己的录音，设置每句起点和终点，播放该片段。关闭面板后会释放录音和临时区间。App 不会把录音上传到服务器。</p></details>
+<details><summary>如何核对安装包？</summary><p>当前内部版本号为 27，安装包大小为 5,195,641 字节。SHA-256 为 <code>9f0f94e548f5924d9f06bde722cb48fada0f35aa02dd2a72d2eefd54034cdbe2</code>。</p></details>
+</div>
+<footer>界面来自 Android 14 模拟器，题目和成绩为测试示例。可轻点截图查看原图。　<a href="#top">回到顶部</a></footer>
+</main>
+</body>
+</html>

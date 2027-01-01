@@ -1,0 +1,48 @@
+{
+  "version": "2.5.1",
+  "code": 23,
+  "release": "local-preview",
+  "publicVersion": "2.5.0",
+  "publicMinCode": 22,
+  "apk": {
+    "bytes": 4933350,
+    "sha256": "963c7b490e7453c49f8c2ebbf569c1989471bbe80849598a246c862c9216fc4a"
+  },
+  "abi": "arm64-v8a",
+  "minimum_sdk": 24,
+  "target_sdk": 34,
+  "signatures": [
+    "v2",
+    "v3"
+  ],
+  "same_signer_as": "2.5.0",
+  "file_hashes": {
+    "src/api/updates.rs": "0ba9e183b0a164f58d6d41af43b546a2c2068d50947a443a6171e1ca67e5febe",
+    "scripts/changelog.py": "8fa3916606973339cdb4b02c73e9bb0a313f62fe28589eecb1250a51abdcb7bb",
+    "scripts/interface251_test.cjs": "59d29e5b80985d7d17d417a5c1992fcb24da89777143b04ca6bc1a3c0539ccbb",
+    "scripts/interface251_test.py": "93bcd77c3824819e7a8e20574c8ea46cd4c10dc33def71ef223300d7791d4993",
+    "deploy/release-2.5.1.json": "7efc8f04c1297cd5fe4a93703307b2ee66fd81f5c6cc38335f5877149dc9ea75",
+    "android/build_apk.sh": "f384e69a768046670a8fc07fb7b9ccead229e9f913067880403d7ecdaa9c0342",
+    "android/build_windows.ps1": "ff5afb8cdb5bbce2ebd9625709de089a3eb48a51d6ae8298466a496566c349e1",
+    "Cargo.toml": "8b870498c3ee2304f7b78685c0fd998a6c8c59639e048ef5de9995818a7e3a15",
+    "Cargo.lock": "bb763ef25baaf17516f4cf12b180c3ef0d40ca4615fe1926e0b32f24ebee182a",
+    "static/announcements.css": "a02903682dd3da96caa919aed913ed11170e6e5d9f006e51617de6786041569b",
+    "static/announcements.js": "6bc87138a7589b88655951e5ed610923d9954a3af99d1cd1c8da879d48120caf",
+    "static/app.js": "9806cfed39a46554cd2add4d53633f32b34b5be186c6bc8ef921f67210b3d327",
+    "static/changes.js": "34abbefff7750f37a0b902c64fa0d7e8ab5ba64cb4720f62a7b70b78d683a9c8",
+    "static/kit.js": "e5cdf881acc36280f0306d39370c0e27fe0357203d576cf7d7dd658bceee179d",
+    "static/library.js": "29ce076ad406ff4acdcc44b3149e8405961c9bd84ac95b8d913106163b9b474e",
+    "static/light.css": "eafe8b2add3028c16bbda51a3b377864b6ebaa84664754e1d47328bf3285a3e3",
+    "static/motion.js": "1a799ad55355f699d28542404c490ac9b475df79e7785df1938df448a21d907b",
+    "static/reasons.css": "f08c16ace1dce481e3436201ffea546cbb762dbef41ddc9015387a755e416b60",
+    "static/reasons.js": "f8b02089f659d5998cde21e51dbb1ac19d7a1aec48c3e1e7ab21727980b3baa6",
+    "static/season.css": "0fe20d226f02ac10c3a0da4da0341d95020eac1b47a93c1a63aa057045822ce9",
+    "static/season.js": "dcceeea4b5ca1e448ade51e4eb834cc9c7a5ae8ccfa732924924c3a649c7f0db",
+    "static/settings.js": "a024eea99004f647c1400d3a8c299c8062a726f4607933b6d600cddd17f25a06",
+    "static/study-motion.css": "2aba75b876aa47be7782eaec63db8c828210d85d91dfeb505540d4c428251234",
+    "static/study.js": "f7bcdc3acb32a84006a32bce819f861e319e6bd1e2bfb209d5a5f9d0d925b751",
+    "static/style.css": "17be9514be212c0d918414b104b79934b8db18b652a7464692bf704b52250e2d",
+    "static/updates.js": "a5a870ed4a7172965202eb8809ae31b4fd20f185fa5aa2e5c890ff0d133da072",
+    "android/src/com/tishuashua/app/MainActivity.java": "7a183760e9d25e99feb5bf8e38874cb6862f8e8ef0c2d36729c0cc99781e5fc0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-31T12:30:57+00:00",
+  "endpoint": "https://www.bing.com/indexnow",
+  "status": 200,
+  "urls": [
+    "https://akun.uno/tishuashua",
+    "https://akun.uno/tishuashua/import-guide.html"
+  ],
+  "sitemap": "https://akun.uno/sitemap.xml",
+  "lastmod": {
+    "https://akun.uno/tishuashua": "2026-12-31T12:29:42Z",
+    "https://akun.uno/tishuashua/import-guide.html": "2026-12-31T12:29:42Z"
+  },
+  "response_bytes": 0,
+  "content_type": "",
+  "release": "84f347de8b1baf4c63a0"
+}

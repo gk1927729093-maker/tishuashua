@@ -1,0 +1,42 @@
+[
+  {
+    "version": "2.1.0",
+    "code": 18,
+    "apk_sha256": "f8c38c3027c52ac299756d499dd3240a0e93d78c6622b9bcd87c9975c73f127a",
+    "apk_bytes": 4675302,
+    "linux_sha256": "c53343752fe9145db65553957f5d505e33ed09229626fc8660ac9132a1d10b53",
+    "linux_bytes": 10949840
+  },
+  {
+    "version": "2.2.0",
+    "code": 19,
+    "apk_sha256": "22844ab0989dc213a45cb6626cbbdcf7d9631f1c242bc0bc799eaacb43dc3bcf",
+    "apk_bytes": 4822758,
+    "linux_sha256": "0a4f73a838868dfc79a9fa33d168e9213fafedf528dc0ba306a7da190da8dff4",
+    "linux_bytes": 11317328
+  },
+  {
+    "version": "2.3.0",
+    "code": 20,
+    "apk_sha256": "20a3947f068f9924ea4132ac4b71e3d5b9980556330fd051d1361479b53ae877",
+    "apk_bytes": 4851430,
+    "linux_sha256": "708d5837cf19b89ea0ad80c170b5ec7cbda14457f11b34fcb5f857a96cd1519a",
+    "linux_bytes": 11398864
+  },
+  {
+    "version": "2.4.0",
+    "code": 21,
+    "apk_sha256": "358b8e77a9707b6923afb2bfb82ee1b9dcb8a464138ea46863c4b3902d8c0d7d",
+    "apk_bytes": 4880102,
+    "linux_sha256": "c10d470a08e59b38d51b662b8415bf1e3d3d75e94dcf192cacadfae49ada47d5",
+    "linux_bytes": 11499472
+  },
+  {
+    "version": "2.5.0",
+    "code": 22,
+    "apk_sha256": "a2483432ecead2814bd6dea739d9576999f7dac5d528116aa624c1755ed9b42c",
+    "apk_bytes": 4925158,
+    "linux_sha256": "052536fb74bbce9911ea39ee3e2c99a6fed4ba398eb6cfb90ef9ffddf68c1a19",
+    "linux_bytes": 11592400
+  }
+]
