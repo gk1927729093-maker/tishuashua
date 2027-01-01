@@ -1,0 +1,8 @@
+.night-entry{display:flex;align-items:center;width:100%;text-align:left;gap:9px;padding:14px 16px;margin:10px 0;color:var(--text);font-size:15px}
+.night-entry span{margin-left:auto;font-size:14px;color:var(--dim)}
+.night-entry svg,.night-row b{flex-shrink:0}
+.night-row{padding:15px 16px;margin-top:12px;border-radius:20px;background:var(--wash);overflow-wrap:anywhere}
+.night-row p,.night-summary p{color:var(--dim);font-size:14px;line-height:1.65;margin:6px 0}
+.night-summary details{text-align:left;font-size:14px;overflow-wrap:anywhere}
+.night-summary summary{padding:10px 0;cursor:pointer}
+.night-row .btn,.night-summary .btn{margin-top:10px}

@@ -1,0 +1,38 @@
+/* 有未读公告才在首页插入轻量提醒，不占用作答区域。 */
+#notice-strip[hidden],.ann-badge[hidden]{display:none!important}
+.ann-strip{display:flex;align-items:center;gap:4px;background:var(--tint);border-radius:17px;margin-top:12px;color:var(--accent)}
+.ann-strip button{min-height:44px;display:flex;align-items:center;justify-content:center;color:inherit;font-size:14px;gap:8px}
+.ann-strip button:first-child{flex:1;min-width:0;padding:0 0 0 14px}
+.ann-strip button:last-child{width:42px;flex:none}
+.ann-strip svg,.ann-strip small{flex:none}
+.ann-strip button span{flex:1;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:550}
+.ann-badge{font-size:12px;background:var(--danger);border-radius:30px;padding:2px 7px;color:#fff;line-height:1.35}
+.ann-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;color:var(--accent);font-weight:550}
+.ann-head button{display:inline-flex;align-items:center;gap:5px;min-height:40px;font-size:14px;color:var(--accent)}
+.ann-head button:disabled{color:var(--dim);opacity:.65}
+.ann-zero{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--dim);padding:36px 0}
+.ann-zero strong{font-size:16px;color:var(--body)}
+.ann-zero svg{color:var(--accent)}
+.ann-item{border-radius:18px;background:var(--fill);margin:0 0 12px;overflow-wrap:anywhere}
+.ann-item summary{padding:15px 16px;cursor:pointer;list-style:none}
+.ann-item summary::-webkit-details-marker{display:none}
+.ann-meta{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:12px;flex-wrap:wrap}
+.ann-meta b{color:var(--accent);font-weight:560}
+.ann-kind{font-style:normal;background:var(--tint);color:var(--accent);padding:4px 8px;border-radius:9px;font-weight:600}
+.ann-kind.maintenance{background:var(--warn-bg);color:var(--warn)}
+.ann-kind.exam{background:var(--violet-bg);color:var(--violet)}
+.ann-kind.version{background:var(--good-bg);color:var(--success)}
+.ann-meta em{margin-left:auto;width:8px;height:8px;background:var(--accent);border-radius:20px}
+.ann-title{display:flex;align-items:center;justify-content:space-between;gap:8px;line-height:1.5;margin-top:10px;text-align:left;font-size:16px;color:var(--ink);font-weight:620}
+.ann-title svg{flex:none;color:var(--dim)}
+.ann-item[open] .ann-title svg{transform:rotate(90deg)}
+.ann-version{margin:0 16px 12px;padding:9px 12px;border-radius:13px;font-size:13px;line-height:1.5;background:var(--tint);color:var(--accent)}
+.ann-text{padding:0 16px 14px;white-space:pre-wrap;font-size:clamp(15px,var(--reading),21px);line-height:1.7;color:var(--body);user-select:text;-webkit-user-select:text}
+.ann-ends{display:block;padding:0 16px 16px;font-size:12px;color:var(--dim)}
+.ann-options{margin-top:16px;border-top:1px solid var(--rule);padding-top:5px}
+.ann-toggle{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%;min-height:56px;padding:12px 2px;font-size:15px;color:var(--ink)}
+.ann-toggle small,.ann-offline{display:block;font-size:12px;color:var(--dim);line-height:1.6;margin-top:4px}
+.ann-toggle i{flex:none;width:42px;height:25px;background:var(--muted);border-radius:22px;display:block;padding:3px}
+.ann-toggle i::before{display:block;content:"";width:19px;height:19px;background:#fff;border-radius:50%;box-shadow:0 1px 4px #12234228;transition:transform .22s var(--ease)}
+.ann-toggle[aria-checked=true] i{background:var(--action)}
+.ann-toggle[aria-checked=true] i::before{transform:translateX(17px)}

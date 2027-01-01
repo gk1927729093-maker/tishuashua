@@ -1,0 +1,133 @@
+/* 英语专项与按卷组卷。使用应用的主题色、字号和间距。 */
+.paper-mode{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin:5px 0 18px;border-radius:22px;padding:4px;background:var(--fill)}
+.paper-mode button{min-height:39px;border-radius:20px;font-size:14px;font-weight:540;color:var(--dim);transition:color .22s,background-color .22s,box-shadow .22s}
+.paper-mode button[aria-pressed=true]{color:var(--accent);background:var(--solid);box-shadow:var(--shade);font-weight:620}
+.paper-setup{margin:0 0 18px}
+.paper-parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;background:var(--weak);border-radius:20px;padding:16px 4px}
+.paper-parts>div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.paper-parts b{color:var(--accent);font-size:19px;font-weight:620}
+.paper-parts small{font-size:12px;font-weight:450}
+.paper-setup p,.paper-subtitle,.material-tip{font-size:13px;color:var(--dim);line-height:1.65;margin:11px 0 7px}
+.material-tip{border-radius:16px;background:var(--wash);padding:10px 13px}
+.item-source{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;color:var(--dim);margin:7px 0 0;font-size:13px;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.item-source i{border-radius:50%;width:3px;height:3px;background:currentColor;opacity:.6}
+.exercise .tags{min-width:0;max-width:calc(100% - 42px)}
+.exercise .tags .tag{white-space:normal;overflow-wrap:anywhere;max-width:100%;line-height:1.5;height:auto}
+.exercise:has(.item-source) .difficulty{display:none}
+.word-chip.in-set{color:var(--dim);background:var(--fill);box-shadow:inset 0 0 0 1px var(--rule)}
+.word-chip.in-set small{color:var(--dim);background:var(--solid)}
+.word-tray .word-chip small{width:auto;min-width:17px;max-width:40px;padding:1px 4px;flex-shrink:0}
+.draft-translation{display:grid;gap:11px;margin:20px 0 10px;font-size:14px;color:var(--dim)}
+.draft-translation .control{width:100%;resize:vertical;background:var(--surface);color:var(--ink);border-radius:21px;padding:16px;font-size:max(16px,var(--reading));line-height:1.6;min-height:172px;scroll-margin:116px 0}
+.translation-compare h3{margin:20px 0 7px;font-size:14px;color:var(--dim)}
+.translation-compare p,.translation-result,.feedback .answer-row b,.review-detail .answer-row b{white-space:pre-wrap;overflow-wrap:anywhere}
+.translation-compare p{font-size:16px;line-height:1.73;color:var(--body)}
+.translation-compare .sample-text{padding:14px 16px;background:var(--weak);border-radius:17px;color:var(--ink)}
+.translation-result{padding:18px 19px;white-space:normal;margin-bottom:12px}
+.translation-result .between h3{font-size:16px;line-height:1.5}
+.translation-result .between>b{flex:none;color:var(--accent);font-size:15px}
+.translation-result details{margin:12px 0}
+.translation-result summary{color:var(--accent);font-size:14px;padding:8px 0;cursor:pointer}
+.translation-result .actions-score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:10px;margin-top:13px}
+.translation-result .actions-score>*{width:100%;padding-inline:10px;min-width:0;font-size:14px}
+@media (max-width:365px){.translation-result{padding:15px}.item-source{font-size:12px}.paper-parts b{font-size:17px}.exercise .word-chip{font-size:14px}}
+
+/* 组卷面板保留底部开考按钮。输入键盘弹出时只滚动中间的配置区域。 */
+.exam-planner .paper-mode.english-available{grid-template-columns:1fr 1.25fr 1fr}
+.exam-planner .paper-mode button{min-width:0;padding-inline:3px;font-size:14px}
+.exam-planner .sheet-body{overflow-anchor:none}
+.exam-planner .sheet-body>.field{margin-block:4px 15px}
+.exam-planner .sheet-foot{box-shadow:0 -1px var(--rule)}
+.custom-setup{padding-bottom:6px}
+.mix-head,.mix-scopes,.mix-chapters summary,.mix-grid label,.mix-tools,.mix-line,.mix-adjust,.mix-points,.mix-check,.mix-config,.mix-pages{display:flex;align-items:center}
+.mix-head{justify-content:space-between;min-height:39px;gap:5px}
+.mix-head b,.mix-name b,.mix-chapters summary,.mix-check span{font-size:14px;color:var(--body);font-weight:590}
+.mix-head button,.mix-tools button,.mix-pages button{font-size:13px;font-weight:520;min-height:38px;color:var(--accent);padding-inline:7px}
+.mix-scopes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.mix-scopes button{font-size:14px;line-height:1.5;min-height:61px;position:relative;border-radius:18px;font-weight:550;background:var(--surface);box-shadow:var(--shade),var(--glint);transition:background-color .24s,color .24s,transform .32s var(--spring)}
+.mix-scopes small{display:block;font:540 14px/1.35 var(--num);margin-top:1px;font-variant-numeric:tabular-nums}
+.mix-scopes button[aria-pressed=true]{color:var(--accent);background:var(--tint);box-shadow:inset 0 0 0 1px var(--weak)}
+.mix-scopes [aria-pressed=true] small{color:inherit}
+.mix-scopes [data-scope=ratio],.mix-exclude{grid-column:span 2;min-height:44px;display:flex;align-items:center;justify-content:center;gap:6px}
+.mix-exclude .control{width:100%;min-width:0;font-size:13px;padding-inline:12px 24px;height:44px;border-radius:18px}
+.mix-templates{flex-wrap:wrap;margin-bottom:6px}
+.mix-templates button:disabled{color:var(--dim)}
+.mix-missing,#mixRecentNote{font-size:13px;line-height:1.55;overflow-wrap:anywhere;margin:9px 4px;color:var(--dim)}
+.mix-missing{color:var(--warn)}
+.mix-chapters,.mix-lines,#mixBalance{background:var(--surface);border-radius:21px;box-shadow:var(--shade),var(--glint)}
+#mixBalance{padding:10px 15px 13px;margin-top:10px;font-size:14px;font-weight:540}
+#mixBalance>div{display:flex;justify-content:space-between;align-items:center}
+#mixRatio{width:50px;border:none;border-radius:13px;height:40px;background:var(--wash);color:var(--ink);font:560 16px var(--num);text-align:center;padding:0}
+#mixSlider{width:100%;height:36px;accent-color:var(--action);margin:0;display:block}
+#mixProjection{display:block;font-size:12px;line-height:1.6;font-weight:400}
+.template-row,.template-options{display:flex;align-items:center;gap:8px}
+.template-row+.template-row{border-top:1px solid var(--rule)}
+.template-row [data-load]{min-width:0;flex:1;text-align:left;overflow-wrap:anywhere;padding:12px 4px}
+.template-row small{display:block;margin-top:5px;font-size:13px}
+.template-row [data-edit]{width:44px;height:44px;color:var(--accent)}
+.template-options button{min-height:44px;color:var(--accent);font-size:14px}
+.template-options [data-template=delete]{margin-left:auto;color:var(--danger)}
+.mix-chapters{margin:12px 0 14px;padding-inline:15px}
+.mix-goals{margin:0 4px 11px}
+.mix-goals summary{display:flex;align-items:center;color:var(--body);font-size:14px;font-weight:590}
+.mix-chapters summary,.mix-goals summary{cursor:pointer;list-style:none;gap:7px;min-height:49px}
+.mix-chapters summary::-webkit-details-marker,.mix-goals summary::-webkit-details-marker{display:none}
+.mix-chapters summary span,.mix-goals summary span{margin-left:auto;font-size:13px;color:var(--accent);overflow-wrap:anywhere}
+.mix-chapters summary svg,.mix-goals summary svg{transition:transform .3s var(--spring);color:var(--dim);flex:none}
+.mix-chapters[open] summary svg,.mix-goals[open] summary svg{transform:rotate(180deg)}
+.mix-tools{justify-content:flex-end;border-top:1px solid var(--rule);gap:8px}
+.mix-grid{padding-bottom:8px}
+.mix-grid label,.mix-check{cursor:pointer;gap:10px;min-height:44px}
+.mix-grid label{padding:6px 0;line-height:1.45;font-size:14px;overflow-wrap:anywhere}
+.mix-grid label+label{border-top:1px solid var(--rule)}
+.mix-grid label small,.mix-check small{margin-left:auto;flex:none;font-size:12px;font-weight:400}
+.mix-grid input,.mix-check input{accent-color:var(--action);border-radius:6px;width:19px;height:19px;margin:0;flex:none}
+.mix-pages{justify-content:space-between;font-size:13px;color:var(--dim)}
+.mix-pages button:disabled,.mix-adjust button:disabled{opacity:.32}
+.mix-lines{padding:1px 14px}
+.mix-line{gap:8px;min-height:65px;flex-wrap:wrap;padding-block:9px}
+.mix-line+.mix-line{border-top:1px solid var(--rule)}
+.mix-name{flex:1;min-width:4.5em}
+.mix-name small{display:block;font-size:12px;font-weight:400;text-wrap:balance}
+.mix-adjust{background:var(--wash);border-radius:24px;gap:0}
+.mix-adjust button{width:41px;height:42px;display:grid;place-items:center;color:var(--accent);border-radius:50%;font:500 22px/1 var(--font);transition:background-color .2s,transform .28s var(--spring)}
+.mix-adjust button:active:not(:disabled){background:var(--weak);transform:scale(.9)}
+.mix-adjust input,.mix-points input{color:var(--ink);font:570 16px/1.4 var(--font);font-variant-numeric:tabular-nums;background:transparent;width:55px;min-width:0;height:40px;border:none;appearance:textfield;text-align:center;border-radius:13px;padding:0}
+.custom-setup input::-webkit-inner-spin-button,.custom-setup input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.mix-points{gap:5px;color:var(--dim);font-size:13px}
+.mix-points input{background:var(--wash);width:50px}
+.mix-points input:disabled{opacity:.4}
+.mix-check{margin:7px 0 5px 4px}
+.mix-check{justify-content:space-between;min-height:56px}
+.mix-check small{display:block}
+.mix-check #mixWeighted{width:50px;height:29px;background:var(--muted);padding:3px;border:0;border-radius:25px;appearance:none;-webkit-appearance:none;cursor:pointer;transition:background-color .25s}
+.mix-check #mixWeighted::before{content:"";display:block;width:23px;height:23px;background:white;border-radius:50%;box-shadow:0 1px 6px #10295419;transition:transform .32s var(--spring)}
+.mix-check #mixWeighted:checked{background:var(--action)}
+.mix-check #mixWeighted:checked::before{transform:translateX(21px)}
+.mix-grid input{appearance:none;-webkit-appearance:none;border-radius:50%;border:1.5px solid var(--muted);width:21px;height:21px;cursor:pointer;transition:border-color .23s,background-color .23s}
+.mix-grid input:checked{border-color:var(--action);background:var(--action)}
+.mix-grid input:checked::before{display:block;content:"";width:10px;height:6px;border:0 solid #fff;border-left-width:2px;border-bottom-width:2px;transform:translate(4px,5px) rotate(-45deg)}
+.mix-config{gap:12px}
+.mix-config .field{margin-block:4px;flex:1;min-width:0}
+.mix-config .control{padding-inline:12px;width:100%;min-width:0}
+.mix-explain{font-size:13px;line-height:1.65;color:var(--dim);margin:8px 4px}
+.mix-summary{line-height:1.5;flex:1.45;min-width:0}
+.mix-summary b,.mix-summary small{display:block}
+.mix-summary b{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;text-wrap:balance}
+.mix-summary small{font-size:12px;color:var(--dim)}
+.mix-summary.warning b{color:var(--warn);font-size:13px}
+.exam-planner .sheet-foot .btn{padding-inline:9px}
+.custom-setup input[aria-invalid=true]{box-shadow:inset 0 0 0 1.25px var(--danger);background:var(--bad-bg);color:var(--danger)}
+.custom-setup input:focus-visible{outline:2px solid var(--accent);outline-offset:0}
+@media(max-width:385px){
+  .mix-lines{padding-inline:10px}
+  .mix-line{gap:5px}
+  .mix-adjust button{width:36px}
+  .mix-adjust input{width:49px}
+  .mix-points input{width:41px}
+  .mix-config{gap:9px}
+  .mix-head button{padding-inline:5px}
+  .mix-summary{flex:1.7}
+  .mix-summary b{font-size:13px}
+  .exam-planner .paper-mode button{font-size:13px}
+}

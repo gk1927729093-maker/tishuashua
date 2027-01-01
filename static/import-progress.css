@@ -1,0 +1,15 @@
+.parse-live .parse-status{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px;color:var(--body)}
+.parse-live .parse-count{font-size:18px;color:var(--accent);font-variant-numeric:tabular-nums}
+.parse-live progress{display:block;inline-size:100%;height:6px;margin:14px 0 18px;border:0;border-radius:99px;background:var(--fill);accent-color:var(--accent);overflow:hidden}
+.parse-live progress::-webkit-progress-bar{background:var(--fill)}
+.parse-live progress::-webkit-progress-value{background:var(--accent);border-radius:99px;transition:width .16s ease-out}
+.parse-live progress:indeterminate{background:linear-gradient(100deg,var(--fill) 15%,var(--accent),var(--fill) 85%);background-size:250% 100%;animation:tss-reading 1.45s ease-in-out infinite alternate}
+.parse-live progress:indeterminate::-webkit-progress-bar{background:transparent}
+@keyframes tss-reading{from{background-position:100% 0}to{background-position:0 0}}
+.parse-samples{margin:0;padding:0 16px;list-style:none;border-radius:20px;background:var(--wash)}
+.parse-samples li{padding:12px 0;color:var(--ink);font-size:15px;line-height:1.5}
+.parse-samples li+li{border-top:1px solid var(--rule)}
+.parse-samples small,.parse-samples span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.parse-samples small{font-size:12px;color:var(--dim);margin-bottom:3px}
+.parse-help{margin:16px 0 0;color:var(--dim);font-size:13px;line-height:1.65}
+@media (prefers-reduced-motion:reduce){.parse-live progress:indeterminate{animation:none}}

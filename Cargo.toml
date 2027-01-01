@@ -1,0 +1,36 @@
+[package]
+name = "tishuashua"
+version = "3.6.0"
+edition = "2021"
+description = "题刷刷 MVP — 导入题库刷题 App（Rust + Axum + SQLite）"
+
+[features]
+# 仅用于本地自动化测试的桌面宿主，不参与发布。
+desktop-preview = []
+# 仅个人云服务器启用，客户端无需包含管理页面。
+web-admin = []
+
+[dependencies]
+base64 = "0.22"
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal", "time", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.44", features = ["bundled"] }
+rand = "0.8"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+argon2 = "0.5.3"
+subtle = "2.6"
+calamine = "0.41"
+# AI 导入：HTTP 客户端（纯 rustls，无系统 OpenSSL 依赖）
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+# Word(.docx) 文本抽取（docx 本质是 zip + XML）
+zip = { version = "9.10", default-features = false, features = ["deflate"] }
+# PDF 文字层抽取
+pdf-extract = "0.12"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

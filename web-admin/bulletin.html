@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex,nofollow">
+  <title>公告中心 · 题刷刷</title>
+  <link rel="icon" href="./orbit.webp" type="image/webp">
+  <link rel="stylesheet" href="./bulletin.css">
+  <script type="module" src="./bulletin.js"></script>
+</head>
+<body>
+  <main>
+    <header><div class="brand"><img width="44" height="44" src="./orbit.webp" alt="">题刷刷</div>
+      <button id="reload" aria-label="刷新公告"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M20 10a8.4 8.4 0 1 0-.8 6M20 4.5v6h-6"/></svg>刷新</button></header>
+    <div class="title"><h1>公告中心</h1><span id="status" role="status">正在获取公告…</span></div>
+    <div class="filters" hidden id="filters" aria-label="公告分类"></div>
+    <section id="messages" aria-label="当前公告" aria-busy="true">
+      <noscript>请开启 JavaScript 后刷新页面。</noscript>
+    </section>
+    <footer>题刷刷 · 仅显示有效期内的公告</footer>
+  </main>
+</body>
+</html>

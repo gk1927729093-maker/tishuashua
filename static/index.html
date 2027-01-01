@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#edf4ff">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="题刷刷，导入自己的题库，随时练习、复习和模拟考试。">
+  <title>题刷刷</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="/static/orbit.webp">
+  <script>
+    try {
+      if (localStorage.getItem('ts_motion') === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.dataset.motion = 'off';
+      const mode = localStorage.getItem('ts_theme');
+      document.documentElement.dataset.theme = (mode === 'light' || mode === 'dark') ? mode :
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+  <script>
+    // 本机首页的三个查询与界面模块并行。只用于首屏，后续页面始终读取最新的数据。
+    if (window.TssUI && location.pathname === '/' && (!location.hash || location.hash === '#/home')) {
+      window.tssHome = Promise.all(['stats', 'banks', 'exams?limit=0&ongoing_limit=1'].map(async path => {
+        const response = await fetch('/api/' + path, {cache:'no-store'});
+        if (!response.ok) throw Error();
+        return response.json();
+      })).catch(() => null);
+    }
+  </script>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/light.css">
+  <link rel="stylesheet" href="/static/study-motion.css">
+  <link rel="stylesheet" href="/static/memo-review.css">
+  <link rel="stylesheet" href="/static/cloud.css">
+  <link rel="stylesheet" href="/static/sync.css">
+  <link rel="stylesheet" href="/static/announcements.css">
+  <link rel="stylesheet" href="/static/devices.css">
+  <link rel="stylesheet" href="/static/bank-updates.css">
+  <link rel="stylesheet" href="/static/corrections.css">
+  <link rel="stylesheet" href="/static/listening.css">
+  <link rel="stylesheet" href="/static/paper.css">
+  <link rel="stylesheet" href="/static/season.css">
+  <link rel="stylesheet" href="/static/reasons.css">
+  <link rel="stylesheet" href="/static/night.css">
+  <link rel="stylesheet" href="/static/portable.css">
+  <link rel="stylesheet" href="/static/import-pick.css">
+  <link rel="stylesheet" href="/static/import-progress.css">
+  <link rel="stylesheet" href="/static/exam-focus.css">
+  <link rel="stylesheet" href="/static/coach.css">
+  <link rel="stylesheet" href="/static/revision.css">
+  <link rel="modulepreload" href="/static/kit.js">
+  <link rel="modulepreload" href="/static/motion.js">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <div id="shell">
+    <main id="view" tabindex="-1"><div class="boot" role="status"><img src="/static/orbit.webp" alt="" width="78" height="78">题刷刷</div></main>
+    <nav id="dock" aria-label="主导航" hidden></nav>
+  </div>
+  <div id="overlays"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>请开启 JavaScript 后再使用题刷刷。</noscript>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* 广场纠错沿用系统弹层、配色、输入控件与返回手势。 */
+.correction-sheet {overflow-wrap:anywhere}
+.correction-sheet .sheet-body {line-height:1.55}
+.correction-sheet .sheet-foot .btn {padding-inline:10px}
+.correction-sheet textarea.control {resize:vertical;max-height:40dvh;min-height:50px;overflow:auto}
+.correction-sheet .field {margin-block:16px}
+.correction-sheet .field:last-child {margin-bottom:9px}
+
+.fix-source,.fix-note,.fix-change,.fix-passage {border-radius:21px;background:var(--solid);margin-block:4px 12px;padding:15px 16px}
+.fix-source {background:linear-gradient(130deg,var(--weak),transparent 90%),var(--solid);box-shadow:var(--glint)}
+.fix-source>span,.fix-source>strong,.fix-meta,.fix-line,.fix-toolbar,.fix-info,.fix-pager,.fix-tabs {display:flex;align-items:center;gap:7px}
+.fix-source>span {color:var(--accent);font-size:13px;font-weight:500}
+.fix-source>strong {font-size:18px;gap:12px;flex-wrap:wrap;margin:5px 0 3px}
+.fix-source>strong>span,.fix-section>span {font-size:13px;font-weight:400;color:var(--dim)}
+.fix-source p,.fix-note p,.fix-passage p,.fix-change p {white-space:pre-wrap;color:var(--body);line-height:1.7;font-size:15px;margin-top:7px}
+.fix-info,.fix-help,.fix-warning {color:var(--dim);font-size:13px;line-height:1.65}
+.fix-info {align-items:baseline;gap:10px;margin:-5px 2px 8px}
+.fix-info span {font-family:var(--num);flex:none;font-variant-numeric:tabular-nums}
+.fix-line {justify-content:space-between;gap:12px}
+.fix-line strong {font-size:16px;line-height:1.5;min-width:0}
+.fix-tabs {padding:4px;background:var(--wash);border-radius:20px;margin:3px 0 11px}
+.fix-tabs button {font-size:15px;color:var(--dim);border-radius:17px;flex:1;min-height:42px}
+.fix-tabs [aria-pressed=true] {background:var(--solid);color:var(--ink);box-shadow:var(--shade);font-weight:550}
+.fix-toolbar {margin:4px 1px 13px;flex-wrap:wrap}
+.fix-toolbar strong {margin-right:auto;font-size:16px;display:inline-flex;align-items:baseline;gap:8px}
+.fix-toolbar strong span {font:500 14px var(--num);color:var(--accent)}
+.fix-toolbar select {color:var(--body);background:var(--wash);border:0;border-radius:18px;min-height:42px;max-width:100%;font-size:14px;padding-inline:11px}
+.fix-toolbar .round {width:42px;height:42px;box-shadow:none;background:var(--wash);color:var(--accent)}
+.fix-list {display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.fix-ticket {padding:15px 16px 13px;text-align:left;min-width:0;display:block;background:var(--solid);border-radius:20px;box-shadow:var(--shade)}
+.fix-ticket .fix-line strong {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fix-snippet {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.55;color:var(--body);margin:7px 0 11px;white-space:pre-line}
+.fix-status {display:inline-flex;flex:none;font-size:12px;color:var(--dim);background:var(--wash);border-radius:10px;padding:4px 9px}
+.fix-pending {color:var(--warn);background:var(--warn-bg)}
+.fix-approved {color:var(--success);background:var(--good-bg)}
+.fix-rejected {color:var(--body);background:var(--fill)}
+.fix-meta {color:var(--dim);font-size:12.5px;flex-wrap:wrap}
+.fix-meta time {margin-left:auto;font-variant-numeric:tabular-nums}
+.fix-pager {justify-content:center;gap:14px;color:var(--dim);font:14px var(--num);margin-top:15px}
+.fix-pager .btn {min-height:42px}
+
+.fix-note small {display:block;font-size:12.5px;margin-top:9px}
+.fix-note .fix-help {font-size:14px;color:var(--dim)}
+.fix-section {margin:22px 1px 11px}
+.fix-passage {padding:0 15px}
+.fix-passage summary {padding:13px 0;color:var(--accent);font-size:15px}
+.fix-passage p {padding-bottom:15px;margin-top:0}
+.fix-change {margin-top:10px}
+.fix-change>div {display:grid;grid-template-columns:3.25em minmax(0,1fr);gap:4px;font-size:14px;margin-top:10px}
+.fix-change>div+div {border-top:1px solid var(--rule);padding-top:10px}
+.fix-change small {margin-top:3px}
+.fix-change p {margin:0}
+.fix-change>div+div small,.fix-change>div+div p {color:var(--accent)}
+.fix-warning {color:var(--warn);background:var(--warn-bg);padding:12px 15px;border-radius:17px;margin-top:10px}
+@media(max-width:359px){
+  .correction-sheet .sheet-foot .btn {font-size:15px;padding-inline:6px}
+  .fix-source,.fix-note,.fix-ticket,.fix-change {padding-inline:13px}
+  .fix-meta {font-size:12px;gap:4px}
+  .fix-toolbar {gap:5px}
+  .fix-toolbar select {padding-inline:8px}
+  .fix-toolbar strong {font-size:15px;gap:5px}
+}
+@media(hover:hover){
+  .fix-ticket:hover {background:var(--soft);box-shadow:inset 0 0 0 1px var(--weak)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .fix-list,.fix-change {animation:arrive .24s var(--ease)}
+}

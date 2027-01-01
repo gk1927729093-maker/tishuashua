@@ -1,0 +1,17 @@
+/* 报告内单选范围。选中项同时显示轮廓和文字变化，长知识点可换行。 */
+.exam-focus{margin-top:12px;padding:17px;line-height:1.45}
+.focus-heading,.focus-topic{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.focus-heading h2{margin:0;font-size:18px;font-weight:650}
+.focus-heading span,.exam-focus p,.focus-topic small{color:var(--dim);font-size:13px}
+.focus-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
+.focus-groups button,.focus-topic{background:var(--wash);border-radius:15px;transition:background-color .2s var(--ease),box-shadow .2s var(--ease),transform .16s var(--ease)}
+.focus-groups button{padding:8px 2px 9px;font-size:13px;color:var(--body)}
+.focus-groups strong{display:block;font:600 21px/1.3 var(--num);font-variant-numeric:tabular-nums}
+.exam-focus h3{font-size:14px;margin:17px 0 6px;font-weight:550;color:var(--body)}
+.focus-topic{width:100%;min-height:46px;padding:10px 12px;margin-top:5px;text-align:left;font-size:15px}
+.focus-topic small{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.exam-focus [aria-pressed=true]{background:var(--weak);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent);font-weight:600}
+.exam-focus [aria-pressed=true] small{color:inherit}
+.exam-focus p{margin:10px 1px 0;line-height:1.55}
+.exam-focus .btn{margin-top:12px}
+@media(max-width:355px){.exam-focus{padding:13px}.focus-topic{flex-wrap:wrap;gap:3px 8px}.focus-heading span{font-size:12px}}

@@ -1,0 +1,38 @@
+/* 登录设备与账号页共用系统色板，列表内只突出本机标记与可操作项。 */
+.dc-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--dim);font-size:13px;margin-bottom:6px}
+.dc-bar b{font:600 15px var(--num);font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.dc-bar button{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:50%;margin-left:auto;color:var(--accent)}
+.dc-list{padding:0;margin:0;list-style:none;background:var(--solid);border-radius:22px}
+.dc-device{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px}
+.dc-device+.dc-device{border-top:1px solid var(--rule)}
+.dc-glyph{display:grid;place-items:center;aspect-ratio:1;background:var(--wash);color:var(--body);border-radius:15px}
+.dc-current .dc-glyph,.dc-title span{background:var(--tint);color:var(--accent)}
+.dc-title{display:flex;align-items:center;gap:6px;margin-bottom:3px;font-size:16px;font-weight:600;line-height:1.4}
+.dc-title bdi{min-width:0;overflow-wrap:anywhere}
+.dc-title span{flex:none;border-radius:8px;font-size:11px;line-height:20px;padding:0 6px}
+.dc-details p{color:var(--dim);font-size:12px;line-height:1.7;font-variant-numeric:tabular-nums}
+.dc-actions{display:flex;flex-direction:column;gap:3px}
+.dc-actions button{min-height:44px;min-width:58px;border-radius:22px;font-size:14px;font-weight:500;color:var(--accent)}
+.dc-actions [data-device-op=revoke]{color:var(--danger);background:var(--bad-bg)}
+.dc-hint{color:var(--dim);font-size:13px;line-height:1.65;margin:14px 4px 4px}
+.dc-error{padding:25px 10px;text-align:center;color:var(--body)}
+.dc-error button{margin-top:18px}
+.dc-editor [data-device-error]{color:var(--danger);font-size:13px;margin-top:8px}
+.dc-editor>div{display:flex;gap:12px;margin-top:20px}
+.dc-editor>div button{flex:1}
+@media(hover:hover){
+  .dc-bar button:hover,.dc-actions [data-device-op=rename]:hover{background:var(--weak)}
+}
+@media(min-width:530px){
+  .dc-actions{flex-direction:row;gap:8px}
+  .dc-device{padding:18px;gap:16px}
+  .dc-details p{font-size:13px}
+}
+@media(max-width:374px){
+  .dc-bar{gap:9px}
+  .dc-device{grid-template-columns:34px minmax(0,1fr) auto;gap:8px;padding:12px 10px}
+  .dc-glyph{border-radius:12px}
+  .dc-glyph .ic{width:21px}
+  .dc-title{font-size:15px}
+  .dc-actions button{min-width:50px}
+}

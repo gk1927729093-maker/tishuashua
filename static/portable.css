@@ -1,0 +1,14 @@
+.portable p,.portable small{color:var(--dim);line-height:1.6;font-size:13px}
+.portable p{margin:0 0 14px}
+.portable .portable-private{color:var(--body);background:var(--weak);padding:13px 15px;border-radius:18px}
+.portable label{display:flex;align-items:center;gap:14px;padding:13px 2px;cursor:pointer}
+.portable label+label{border-top:1px solid var(--rule)}
+.portable label span{flex:1;min-width:0;font-size:15px;font-weight:600}
+.portable label small{display:block;margin-top:3px;font-weight:400}
+.portable input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent);flex:none;margin:0 4px}
+.portable .portable-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;margin:0 0 15px;padding:10px 15px;background:var(--wash);border-radius:18px}
+.portable-stats div{display:flex;align-items:center;justify-content:space-between;gap:5px;line-height:1.5;padding:6px 0;font-size:13px}
+.portable-stats b{color:var(--accent);font-variant-numeric:tabular-nums}
+.portable [role=status]:not(:empty){display:block;padding:8px 0;font-size:14px;color:var(--accent)}
+.portable .portable-warn{color:var(--warn)}
+@media(max-width:360px){.portable p{margin-bottom:10px}.portable label{padding-block:9px}.portable .portable-stats{column-gap:13px;padding-inline:11px}}
