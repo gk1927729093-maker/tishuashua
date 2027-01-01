@@ -1,0 +1,37 @@
+[Unit]
+Description=Tishuashua private question bank
+After=network.target
+
+[Service]
+Type=simple
+User=tishuashua
+Group=tishuashua
+StateDirectory=tishuashua
+StateDirectoryMode=0700
+WorkingDirectory=/var/lib/tishuashua
+ExecStart=/opt/tishuashua/tishuashua
+Environment=TISHUA_CLOUD_ONLY=1
+Environment=TISHUA_DB=/var/lib/tishuashua/cloud.db
+Environment=PORT=18769
+Environment=TZ=Asia/Shanghai
+Environment=TOKIO_WORKER_THREADS=2
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+RestrictAddressFamilies=AF_UNIX AF_INET
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+LockPersonality=yes
+MemoryMax=384M
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target

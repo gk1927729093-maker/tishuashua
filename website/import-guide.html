@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#edf4ff">
+  <title>题刷刷怎么导入题库？Word、Excel、PDF 教程与 CSV 模板</title>
+  <meta name="description" content="从题刷刷首页选择文件，核对题干和答案后导入。查看 Word、Excel、PDF 和 CSV 的题库格式，下载含单选、多选、判断、填空、阅读理解和选词填空的示例模板。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://akun.uno/tishuashua/import-guide.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="题刷刷">
+  <meta property="og:title" content="题刷刷怎么导入题库？Word、Excel、PDF 教程与 CSV 模板">
+  <meta property="og:description" content="先用 12 道示例题试一遍，再导入自己的试卷。含六种题型的填写方法和常见问题。">
+  <meta property="og:url" content="https://akun.uno/tishuashua/import-guide.html">
+  <meta property="og:image" content="https://akun.uno/tishuashua/assets/share.jpg">
+  <meta property="og:image:alt" content="题刷刷安卓版的学习首页与答题界面">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/webp" href="/tishuashua/assets/orbit.webp">
+  <link rel="stylesheet" href="/tishuashua/assets/site.css">
+  <link rel="stylesheet" href="/tishuashua/assets/guide.css">
+  <script src="/tishuashua/assets/appearance.js"></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"题刷刷","item":"https://akun.uno/tishuashua"},
+        {"@type":"ListItem","position":2,"name":"题库导入教程","item":"https://akun.uno/tishuashua/import-guide.html"}
+      ]
+    }
+  </script>
+</head>
+<body class="guide" id="top">
+  <header class="reader g-head">
+    <div class="crumbs"><a href="/tishuashua"><img src="/tishuashua/assets/orbit.webp" width="38" height="38" alt="">题刷刷</a><span>题库导入教程</span></div>
+    <a class="g-get" href="/tishuashua#download">下载安卓版</a>
+  </header>
+  <main class="reader">
+    <section class="lead" aria-labelledby="guide-title">
+      <div>
+        <h1 id="guide-title">怎么把试卷<br>导入题刷刷？</h1>
+        <p>在首页点「导入」，选一份 Word、Excel 或 PDF 文件。想先试一遍，可以用这份含 6 种题型的示例题库。</p>
+        <a class="g-save" href="/tishuashua/assets/tishuashua-sample.csv" download="题刷刷-示例题库.csv">
+          <svg class="line" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-2"/></svg>下载 CSV 模板
+        </a>
+        <small>12 道题 · 附答案解析 · Excel 可编辑</small>
+      </div>
+      <div class="g-screen">
+        <img class="day" width="975" height="2000" src="/tishuashua/assets/import.webp" alt="题刷刷的导入题库页，文件标签下有选择文件、下载模板和格式说明">
+        <img class="night" width="975" height="2000" src="/tishuashua/assets/import-dark.webp" alt="深色模式下的导入题库页，文件标签下有选择文件、下载模板和格式说明">
+      </div>
+    </section>
+    <section aria-labelledby="steps">
+      <h2 id="steps">从选文件到开始练习</h2>
+      <ol class="g-steps">
+        <li><h3>选择文件</h3><p>先把文件保存到手机。打开题刷刷，在首页点「导入」，切到「文件」，再点「选择文件」。本机练习无需账号。</p></li>
+        <li><h3>核对题目</h3><p>预览时对照原题检查选项和答案。可按章节或逐题勾选，同一篇阅读材料下的小题会一起选中。</p></li>
+        <li><h3>确认导入</h3><p>第一次试用建议选「新建题库」。输入题库名称，点「确认导入」。用上面的模板应能看到 12 道题。</p></li>
+      </ol>
+    </section>
+    <section aria-labelledby="formats">
+      <h2 id="formats">不同文件怎么整理？</h2>
+      <div class="g-panel">
+        <div class="g-row"><h3>Word 和文本</h3><div><p>用 DOCX 保存，旧版 DOC 请先另存为 DOCX。题号、选项和答案分行排列，答案放在对应题目的后面。也可以在导入页选「粘贴文本」。</p>
+          <pre>1. 哪种数据结构遵循先进先出原则？
+A. 栈
+B. 队列
+C. 集合
+D. 二叉树
+答案：B
+解析：队列在队尾插入、队首删除。</pre>
+        </div></div>
+        <div class="g-row"><h3>Excel 和 CSV</h3><div><p>Excel 读取第一张工作表，支持 XLSX、XLSM。用模板时保留首行表头，每道题占一行，选项分别放在「选项A」到「选项D」列。多选答案可以写成 ACD。</p>
+          <p>用 Excel 编辑带英文逗号的题目后，另存为 CSV UTF-8，或直接保存为 XLSX。这样「解析」里的逗号就不会把后面的列挤错位。</p>
+        </div></div>
+        <div class="g-row"><h3>PDF 和扫描件</h3><p>先试试能不能选中并复制题干。带文字层的 PDF 可以直接导入。只有图片的扫描件需要先提取文字，或用「拍照收题」。使用外部模型前，请确认服务商及发送范围。</p></div>
+      </div>
+    </section>
+    <section id="examples" aria-labelledby="examples-title">
+      <h2 id="examples-title">怎样核对导入的答案？</h2>
+      <div class="g-panel">
+        <div class="g-row"><h3>先试 12 道示例题</h3><p><a href="/tishuashua/assets/tishuashua-sample.csv" download="题刷刷-示例题库.csv">下载 CSV 模板</a>，在题刷刷首页点「导入」，选择「文件」并打开模板。按原题号找到下面三道题，对照预览检查答案。</p></div>
+        <div class="g-row"><h3>第 2 题 · 多选</h3><div><p>哪些场景适合用栈记录操作顺序？撤销编辑、检查括号配对和从书堆顶部取书都符合后进先出。按到达顺序排队属于队列。</p>
+          <dl><dt>题型</dt><dd>多选</dd><dt>答案</dt><dd><code>ACD</code>，三个字母填在同一个单元格。</dd></dl>
+        </div></div>
+        <div class="g-row"><h3>第 4 题 · 判断</h3><p>“在一棵非空二叉树中，先序遍历首先访问根节点。”在「题型」列填「判断」，「答案」列填「对」，选项列留空。</p></div>
+        <div class="g-row"><h3>第 7 题 · 填空</h3><p>顺序表有 6 个元素，删除第 2 个并保持顺序。原来的第 3 至第 6 个元素都要前移，所以「答案」列填 <code>4</code>。把计算过程写进「解析」列。</p></div>
+      </div>
+    </section>
+    <section aria-labelledby="english">
+      <h2 id="english">英语题怎么填？</h2>
+      <div class="g-panel">
+        <div class="g-row"><h3>阅读理解</h3><p>每个小题一行，同一篇原文填在各行的「材料」列。题干、选项、答案和解析分别填写。模板第 10、11 题共用一篇短文，可以直接照着改。</p></div>
+        <div class="g-row"><h3>选词填空</h3><div><p>在「题干」中用 <code>___</code> 标出空位。「词库」用英文竖线分开，答案按空位顺序填对应字母，用英文分号分开。</p>
+        <dl><dt>题干</dt><dd lang="en">Maya drew a map of the ___. She used a blue pencil to ___ the route and wrote a short ___ below the map.</dd>
+          <dt>词库</dt><dd><code>note|coast|mark|swim|slowly</code></dd>
+          <dt>答案</dt><dd><code>B;C;A</code></dd></dl>
+        </div></div>
+      </div>
+    </section>
+    <section aria-labelledby="errors">
+      <h2 id="errors">导入遇到问题</h2>
+      <div class="g-panel">
+        <div class="g-row"><h3>文件太大</h3><p>单个文件最多 40 MB。按章节拆分时，尽量把共用的阅读原文、题目和答案留在同一个文件中。</p></div>
+        <div class="g-row"><h3>题数和原文对不上</h3><p>先看预览中的待检查项，再确认勾选范围、工作表和重复题处理方式。选了「跳过重复题」时，已有的题目不会再次导入。</p></div>
+        <div class="g-row"><h3>导错题库</h3><p>到「我的」中的「导入记录」查找这一批，先核对再撤销。导入后已修改或作答的题目可能无法撤销，请勿清空整个题库。</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="reader g-end"><a href="/tishuashua">返回题刷刷官网</a><a href="/tishuashua#features">在线试做</a><a href="#top">回到顶部</a></div></footer>
+</body>
+</html>

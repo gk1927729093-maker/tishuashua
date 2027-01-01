@@ -12,7 +12,7 @@
 *.pdf binary
 *.docx binary
 *.xlsx binary
-*.csv -text
+*.csv -text whitespace=cr-at-eol
 *.lock linguist-generated=true
 package-lock.json linguist-generated=true
 docs/** linguist-documentation=true

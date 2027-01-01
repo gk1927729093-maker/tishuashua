@@ -1,0 +1,67 @@
+# 在 akun.uno 的站点块内使用 import 引入。其他站点和服务保留原有配置。
+# 统一分享链接和搜索结果。外部别名先规范化，保留查询参数，锚点由浏览器继承。
+@tssAliasQuery {
+	path /tishuashua/ /tishuashua/index.html
+	expression `{query} != ""`
+}
+@tssAlias path /tishuashua/ /tishuashua/index.html
+redir @tssAliasQuery https://akun.uno/tishuashua?{query} 308
+redir @tssAlias https://akun.uno/tishuashua 308
+# 规范网址内部补斜线，仅用于静态文件匹配。
+rewrite /tishuashua /tishuashua/
+handle_path /tishuashua/* {
+	@tssData not path / /import-guide.html /assets/*
+	header @tssData Cache-Control "no-store"
+	# 允许抓取公开页面和配图，后台、接口与文件下载不进入搜索结果。
+	@tssNonPage path /admin /admin/* /api/* /releases/* /assets/tishuashua-sample.csv
+	header @tssNonPage X-Robots-Tag "noindex"
+	header /assets/tishuashua-sample.csv Content-Disposition "attachment"
+	@tssIntro path / /import-guide.html /assets/*
+	handle @tssIntro {
+		root * /opt/tishuashua/website/current
+		header {
+			Cache-Control "no-cache"
+			Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+			Referrer-Policy "strict-origin-when-cross-origin"
+			Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		}
+		file_server {
+			disable_canonical_uris
+		}
+	}
+	@studioFile path /admin/api/studio-import
+	request_body @studioFile {
+		max_size 56MiB
+	}
+	@regular not path /admin/api/studio-import
+	request_body @regular {
+		max_size 40MiB
+	}
+	# 旧协议会拼出此地址。电脑版已停止服务，只显示迁移说明。
+	handle /releases/17/windows.exe {
+		redir "https://akun.uno/tishuashua#windows" 302
+	}
+	@installer path_regexp appbinary ^/releases/[1-9][0-9]{0,9}/(android\.apk|windows\.exe)$
+	handle @installer {
+		root * /opt/tishuashua
+		header Content-Disposition "attachment"
+		header X-Content-Type-Options "nosniff"
+		file_server
+	}
+	# 后台仅转发独立管理路由。测试用的本机练习、文件及配置接口继续不开放。
+	@management path /admin /admin/* /notices /notices/* /api/cloud/notices
+	handle @management {
+		reverse_proxy 127.0.0.1:18769 {
+			header_up X-TSS-Peer {remote_host}
+		}
+	}
+	@bank path /api/cloud/update /api/cloud/info /api/cloud/pair /api/cloud/disconnect /api/cloud/banks /api/cloud/banks/* /api/cloud/register /api/cloud/login /api/cloud/password /api/cloud/close-account /api/cloud/profile /api/cloud/account/devices /api/cloud/corrections /api/cloud/bank-updates /api/cloud/admin/invite /api/cloud/admin/role /api/cloud/admin/members /api/cloud/study /api/cloud/public /api/cloud/public/*
+	handle @bank {
+		reverse_proxy 127.0.0.1:18769 {
+			header_up X-TSS-Peer {remote_host}
+		}
+	}
+	handle {
+		respond 404
+	}
+}

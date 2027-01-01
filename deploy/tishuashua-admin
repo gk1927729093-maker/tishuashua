@@ -1,0 +1,13 @@
+#!/bin/sh
+# 只接受服务进程支持的本机管理子命令，不通过 HTTP 暴露。
+set -eu
+case "${1-}" in
+    provision-owner|invite-code|cancel-invites|pair-code|devices|cancel-code) test "$#" -eq 1 ;;
+    revoke|unpublish) test "$#" -eq 2 ;;
+    *) echo 'Usage: tishuashua-admin provision-owner|invite-code|cancel-invites|pair-code|devices|cancel-code|revoke <ID>|unpublish <BANK_ID>' >&2; exit 2 ;;
+esac
+cd /var/lib/tishuashua
+umask 077
+exec /usr/sbin/runuser -u tishuashua -- /usr/bin/env -i PATH=/usr/bin:/bin \
+    TISHUA_CLOUD_ONLY=1 TISHUA_DB=/var/lib/tishuashua/cloud.db TOKIO_WORKER_THREADS=1 \
+    /opt/tishuashua/tishuashua "$@"

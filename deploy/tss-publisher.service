@@ -1,0 +1,36 @@
+[Unit]
+Description=Tishuashua signed release service
+After=local-fs.target
+
+[Service]
+Type=simple
+User=tss-publisher
+Group=tss-publisher
+WorkingDirectory=/opt/tishuashua/publisher
+ExecStart=/usr/bin/python3 -I -B /opt/tishuashua/publisher/web_publish.py serve
+Environment=TSS_PUBLISH_JAVA=/opt/tishuashua/publisher/jre/bin/java
+RuntimeDirectory=tss-publisher
+RuntimeDirectoryMode=0750
+StateDirectory=tss-publisher
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/tishuashua/releases
+ProtectHome=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+LockPersonality=yes
+TasksMax=64
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

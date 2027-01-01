@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f5faff">
+  <title>题刷刷官网｜安卓版下载、题库导入与模拟考试</title>
+  <meta name="description" content="题刷刷是一款 Android 刷题应用。导入 Word、Excel、CSV 或 PDF 题库，按题型随机练习、定时背题、整理错题或自由组卷。官网提供安卓安装包、在线试做和题库导入教程。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://akun.uno/tishuashua">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="题刷刷">
+  <meta property="og:title" content="题刷刷官网｜安卓版下载、题库导入与模拟考试">
+  <meta property="og:description" content="导入自己的题库，定时背题、重练错题、自由组卷。打开官网在线试做，或下载题刷刷安卓版。">
+  <meta property="og:url" content="https://akun.uno/tishuashua">
+  <meta property="og:image" content="https://akun.uno/tishuashua/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="题刷刷安卓版的学习首页和答题界面">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://akun.uno/tishuashua",
+      "name": "题刷刷官网｜安卓版下载、题库导入与模拟考试",
+      "inLanguage": "zh-CN",
+      "description": "题刷刷安卓应用的功能介绍、在线试做、更新记录和安装说明。",
+      "primaryImageOfPage": "https://akun.uno/tishuashua/assets/share.jpg",
+      "relatedLink": "https://akun.uno/tishuashua/import-guide.html",
+      "mainEntity": {
+        "@type": "MobileApplication",
+        "@id": "https://akun.uno/tishuashua#app",
+        "name": "题刷刷",
+        "url": "https://akun.uno/tishuashua",
+        "image": "https://akun.uno/tishuashua/assets/orbit.webp",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Android 7.0 及以上",
+        "processorRequirements": "ARM64",
+        "inLanguage": "zh-CN",
+        "description": "将自己的 Word、Excel、CSV 和 PDF 题库导入手机，离线练习、定时背题、复习错题或自由组卷模拟考试。",
+        "installUrl": "https://akun.uno/tishuashua#download"
+      }
+    }
+  </script>
+  <link rel="icon" href="/tishuashua/assets/orbit.webp" type="image/webp">
+  <link rel="preload" href="/tishuashua/assets/wave.webp" as="image">
+  <link rel="stylesheet" href="/tishuashua/assets/site.css">
+  <link rel="stylesheet" href="/tishuashua/assets/mobile.css">
+  <script src="/tishuashua/assets/appearance.js"></script>
+  <link rel="modulepreload" href="/tishuashua/assets/motion.js">
+  <link rel="modulepreload" href="/tishuashua/assets/mobile.js">
+  <script type="module" src="/tishuashua/assets/site.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols" width="0" height="0">
+    <symbol id="tab-home" viewBox="0 0 24 24"><path d="M3 10.4c0-1.1.4-1.8 1.4-2.6l5.7-4.4a3 3 0 0 1 3.8 0l5.7 4.4c1 .8 1.4 1.5 1.4 2.6v7.2c0 2.3-1.4 3.4-3.6 3.4H6.6C4.4 21 3 19.9 3 17.6z M9.8 16.6h4.4"/></symbol>
+    <symbol id="tab-study" viewBox="0 0 24 24"><rect x="3" y="3.5" width="14.8" height="17.5" rx="3.8"/><path d="M7 8h6M7 12h3m6 2 4.4-4.4 2 2L18 16l-3 1z"/></symbol>
+    <symbol id="tab-gallery" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="4"/><path d="M10 17.7h4"/></symbol>
+    <symbol id="tab-help" viewBox="0 0 24 24"><path d="M8.5 3h7A6.5 6.5 0 0 1 22 9.5V12a6.5 6.5 0 0 1-6.5 6.5h-3.6L6.5 22v-3.8A6.5 6.5 0 0 1 2 12V9.5A6.5 6.5 0 0 1 8.5 3Z"/><path d="M9.7 8.6c.5-2.9 5-2.6 4.5.5-.2 1.1-2.2 1.7-2.2 2.6m-.1 3h.2"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M4 16.5c1-1.3 1.6-3.1 1.6-6a6.4 6.4 0 0 1 12.8 0c0 2.9.6 4.7 1.6 6a1.2 1.2 0 0 1-1 1.9H5a1.2 1.2 0 0 1-1-1.9ZM9.8 21c1 .8 3.4.8 4.4 0M12 3.7V2"/></symbol>
+    <symbol id="theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path fill="currentColor" stroke="none" d="M12 3a9 9 0 1 1 0 18Z"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M2.5 7q0-3.2 3.3-3.2h3.4l3 3h6q3.2 0 3.2 3.2v7.1q0 3.1-3.2 3.1H5.7q-3.2 0-3.2-3.1zM3 10h18"/></symbol>
+    <symbol id="books" viewBox="0 0 24 24"><path d="M5.2 3.5h3.6a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5.2a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z M14.6 4.4l1.9-.4a2 2 0 0 1 2.4 1.5l2.4 12.1a2 2 0 0 1-1.6 2.4l-1.9.4a2 2 0 0 1-2.4-1.6L13 6.7a2 2 0 0 1 1.6-2.3z M5.9 7.5h2.2M16 8l1.1-.2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12.4 5.3 5.3L20 6.5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path stroke-width="2.9" d="M4.5 19V11m7.5 8V4.5M19.5 19v-6"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2.7 20 6v5c0 5.2-3 8.5-8 10.4-5-1.9-8-5.2-8-10.4V6zM8.4 11.5l2.4 2.4 4.7-4.8"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></symbol>
+    <symbol id="start" viewBox="0 0 24 24"><path d="M6 5.4c0-1.8 1.8-2.7 3.2-1.9l11.1 6.7c1.4.9 1.4 2.7 0 3.6L9.2 20.5c-1.4.8-3.2-.1-3.2-1.9Z" fill="currentColor"/></symbol>
+    <symbol id="signal" viewBox="0 0 60 14" fill="currentColor">
+      <path d="M0 12V9h2.5v3zm4 0V7h2.5v5zm4 0V4.5h2.5V12zm4 0V2h2.5v10zM18 4q8-6 16 0l-2 2.2Q26 2 20 6.2zm3.2 3.5Q26 4 30.8 7.5l-2 2.3q-2.8-2-5.6 0zm3 3.6Q26 9.6 27.8 11L26 13z"/>
+      <rect x="38" y="2.5" width="19" height="9" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.35"/>
+      <rect x="39.5" y="4" width="15" height="6" rx="1.3"/><path d="M58.5 5q3 2 0 4Z"/>
+    </symbol>
+    <symbol id="android" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M1.1 17.6c.3-3.9 2.5-7.1 5.5-8.9L4.7 5.4a.66.66 0 0 1 1.15-.66l1.94 3.35A11.5 11.5 0 0 1 12 7.25c1.5 0 2.91.3 4.21.84l1.94-3.35a.66.66 0 1 1 1.15.66l-1.9 3.3c3 1.8 5.2 5 5.5 8.9H1.1Zm6-3.05a1.04 1.04 0 1 0 0-2.08 1.04 1.04 0 0 0 0 2.08Zm9.8 0a1.04 1.04 0 1 0 0-2.08 1.04 1.04 0 0 0 0 2.08Z"/>
+    </symbol>
+    <symbol id="qr" viewBox="0 0 24 24">
+      <g stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="3" width="6.5" height="6.5" rx="1.25"/><rect x="14.5" y="3" width="6.5" height="6.5" rx="1.25"/><rect x="3" y="14.5" width="6.5" height="6.5" rx="1.25"/><path d="M14.5 14.5h2.3v2.4H21v4.2m-6.5-1.6V21h2.2M21 14v.1"/></g>
+    </symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2.5Q4 21 6.5 21h11Q20 21 20 18.5V16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="7.5" y="7.5" width="13" height="13" rx="3"/><path d="M15.5 4.5q-.8-1.2-2.6-1.2H6.4q-3 0-3 3V13q0 2 1.2 2.6"/></symbol>
+  </svg>
+  <a class="skip" href="#home">跳到正文</a>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#home"><img src="/tishuashua/assets/orbit.webp" width="50" height="50" alt="">题刷刷</a>
+      <nav id="menu" class="frost" aria-label="主导航">
+        <i class="lens" aria-hidden="true"></i>
+        <a href="#home" aria-current="location"><svg class="line" aria-hidden="true"><use href="#tab-home"/></svg><span>首页</span></a>
+        <a href="#features"><svg class="line" aria-hidden="true"><use href="#tab-study"/></svg><span class="wide-name">功能体验</span><span class="phone-name">试做</span></a>
+        <a href="#preview"><svg class="line" aria-hidden="true"><use href="#tab-gallery"/></svg><span><span class="wide-name">界面</span>预览</span></a>
+        <a href="#faq"><svg class="line" aria-hidden="true"><use href="#tab-help"/></svg><span class="wide-name">常见问题</span><span class="phone-name">帮助</span></a>
+        <a href="#download" class="mobile-link"><svg class="line" aria-hidden="true"><use href="#down"/></svg><span>下载</span></a>
+        <a href="/tishuashua/notices/" class="desk-link" target="_blank" rel="noopener">公告中心<svg class="line" aria-hidden="true"><use href="#external"/></svg></a>
+      </nav>
+      <div class="top-end">
+        <button class="appearance frost js-only" type="button" aria-label="外观与动效" title="外观与动效" aria-haspopup="dialog" data-popup="appearance"><svg class="line" aria-hidden="true"><use href="#theme"/></svg></button>
+        <a href="/tishuashua/notices/" class="bulletin frost" aria-label="公告中心"><svg class="line" aria-hidden="true"><use href="#bell"/></svg>公告</a>
+        <a href="#download" class="action blue compact"><svg class="line" aria-hidden="true"><use href="#down"/></svg>下载应用</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="wrap hero-in">
+        <div class="intro">
+          <button class="version js-only" data-popup="release" aria-haspopup="dialog" type="button"><i></i><span data-version>v3.6.0</span> 更新记录<svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+          <a class="text-link prep-jump js-only" href="#today">试算能否练完<svg class="line" aria-hidden="true"><use href="#chevron"/></svg></a>
+          <h1 id="hero-title">题刷刷<br><span>今天练什么？</span></h1>
+          <p>导入自己的题库，算算每天练多少题。<br>同一考点换一道题，看看是否真学会了。<br>考前最后一页，留给常错和存疑的题。</p>
+          <div class="actions">
+            <a href="/tishuashua/releases/27/android.apk" class="action blue" data-system="android" download><svg aria-hidden="true"><use href="#android"/></svg>Android 下载</a>
+            <button type="button" class="action light launch js-only" aria-haspopup="dialog" aria-controls="study"><svg aria-hidden="true"><use href="#start"/></svg>在线试做</button>
+            <button type="button" class="action qr-trigger js-only" data-popup="scan" aria-haspopup="dialog" aria-label="手机扫码下载" title="手机扫码下载"><svg aria-hidden="true"><use href="#qr"/></svg></button>
+          </div>
+          <div class="browser-tip" hidden>
+            <span>若下载未开始，请从右上角菜单选择在浏览器中打开。</span>
+            <button class="text-link" type="button" data-copy="mobile-address">复制链接</button>
+            <a class="address" id="mobile-address" href="https://akun.uno/tishuashua#download" hidden>https://akun.uno/tishuashua#download</a>
+            <div class="copy-state" role="status"></div>
+          </div>
+        </div>
+        <div class="showcase" role="group" aria-label="题刷刷应用界面，点击可放大">
+          <div class="device hero-back">
+            <div class="glass">
+              <div class="system" aria-hidden="true"><span>10:08</span><i></i><svg viewBox="0 0 60 14"><use href="#signal"/></svg></div>
+              <picture class="screen-image"><source media="(prefers-color-scheme: dark)" srcset="/tishuashua/assets/answer-dark.webp"><img src="/tishuashua/assets/answer.webp" alt="" width="975" height="2000" fetchpriority="high" decoding="async"></picture>
+              <div class="chin"></div>
+            </div>
+            <button type="button" class="open-screen js-only" aria-label="放大查看答题反馈" aria-haspopup="dialog" data-zoom="answer"></button>
+          </div>
+          <div class="device hero-front">
+            <div class="glass">
+              <div class="system" aria-hidden="true"><span>10:08</span><i></i><svg viewBox="0 0 60 14"><use href="#signal"/></svg></div>
+              <picture class="screen-image"><source media="(prefers-color-scheme: dark)" srcset="/tishuashua/assets/home-dark.webp"><img src="/tishuashua/assets/home.webp" alt="" width="975" height="2000" fetchpriority="high" decoding="async"></picture>
+              <div class="chin"></div>
+            </div>
+            <button type="button" class="open-screen js-only" aria-label="放大查看学习首页" aria-haspopup="dialog" data-zoom="home"></button>
+          </div>
+        </div>
+        <div class="deck-pager" role="group" aria-label="切换应用画面">
+          <button type="button" aria-label="学习统计" aria-pressed="false"></button>
+          <button type="button" aria-label="学习首页" aria-pressed="true"></button>
+          <button type="button" aria-label="答题反馈" aria-pressed="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" data-mode="order" class="features wrap" aria-labelledby="feature-heading">
+      <h2 id="feature-heading" class="sr">五种练习方式</h2>
+      <div class="mode-row" role="group" aria-label="选择练习方式，下方可直接试做">
+        <i class="lens" aria-hidden="true"></i>
+        <button class="mode" type="button" data-mode="order" aria-controls="demo" aria-pressed="true"><img src="/tishuashua/assets/order.svg" width="68" height="68" alt=""><span><strong>顺序练习</strong><small>按题目顺序逐题巩固</small></span></button>
+        <button class="mode" type="button" data-mode="random" aria-controls="demo" aria-pressed="false"><img src="/tishuashua/assets/random.svg" width="68" height="68" alt=""><span><strong>随机练习</strong><small>打乱顺序，随时自测</small></span></button>
+        <button class="mode" type="button" data-mode="memorize" aria-controls="demo" aria-pressed="false"><img src="/tishuashua/assets/memorize.svg" width="68" height="68" alt=""><span><strong>背题模式</strong><small>手动翻题或定时背题</small></span></button>
+        <button class="mode" type="button" data-mode="wrong" aria-controls="demo" aria-pressed="false"><img src="/tishuashua/assets/wrong.svg" width="68" height="68" alt=""><span><strong>错题重练</strong><small>只收真正答错的题</small></span></button>
+        <button class="mode" type="button" data-mode="exam" aria-controls="demo" aria-pressed="false"><img src="/tishuashua/assets/exam.svg" width="68" height="68" alt=""><span><strong>模拟考试</strong><small>自由组卷，考后短练</small></span></button>
+      </div>
+      <article id="demo" class="demo js-only" aria-labelledby="demo-title">
+        <div class="demo-about">
+          <div class="demo-badge" aria-hidden="true"><img width="90" height="90" src="/tishuashua/assets/order.svg" alt=""></div>
+          <button type="button" class="launch focus-open frost" aria-haspopup="dialog" aria-controls="study"><svg class="line" aria-hidden="true"><use href="#expand"/></svg>全屏试做</button>
+          <div class="eyebrow">在线试做</div>
+          <h3 id="demo-title">顺序练习</h3>
+          <p id="demo-intro">从第一题开始，选好答案后提交，就能查看答案和解析。</p>
+          <div class="demo-privacy"><svg class="line" aria-hidden="true"><use href="#shield"/></svg>仅使用示例题，不计入学习记录</div>
+        </div>
+        <div class="sheet">
+          <div class="sheet-head"><span id="question-kind"></span><span id="counter"></span><span class="meter" aria-hidden="true"><i id="progress"></i></span><span id="timer" role="timer" hidden></span></div>
+          <div class="paper">
+          <h4 id="question" tabindex="-1"></h4>
+          <div id="exam-setup" hidden>
+            <div class="exam-options" role="group" aria-label="各题型的题量"></div>
+            <div class="exam-duration" role="group" aria-label="考试时长">
+              <span>考试时长</span>
+              <button type="button" data-minutes="2" aria-pressed="true">2 分钟</button>
+              <button type="button" data-minutes="5" aria-pressed="false">5 分钟</button>
+              <label><input type="number" inputmode="numeric" id="exam-time" min="1" max="300" placeholder="自定" aria-label="自定义分钟数"><span>分钟</span></label>
+            </div>
+            <div class="exam-sort"><label for="mix">打乱题型顺序</label><button type="button" id="mix" role="switch" aria-checked="false" aria-label="打乱题型顺序"></button></div>
+            <p class="exam-hint" id="exam-hint" role="status"></p>
+          </div>
+          <div id="choices" role="group" aria-labelledby="question"></div>
+          <button class="plain" type="button" id="leave-blank" hidden>跳过本题</button>
+          <div id="feedback" role="status"></div>
+          </div>
+          <div class="sheet-foot">
+            <button type="button" id="memo-open" aria-label="定时背题" aria-describedby="memo-clock" aria-haspopup="dialog" aria-controls="memo-dialog" hidden>
+              <svg viewBox="0 0 24 24" class="line" aria-hidden="true"><circle cx="12" cy="13.5" r="8.5"/><path d="M10 2h4m-2 0v3m6 2 1.6-1.6M12 9v4.5l3 1.5"/></svg>
+              <span id="memo-label">定时背题</span>
+              <span id="memo-clock" role="timer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle id="memo-ring" pathLength="100" cx="12" cy="12" r="9"/></svg><span></span></span>
+            </button>
+            <button type="button" id="memo-pause" hidden>暂停</button>
+            <span id="memo-last" role="status" hidden>已停在最后一题</span>
+            <button class="plain" type="button" id="previous" hidden>上一题</button>
+            <button class="action blue" id="submit" type="button">提交答案</button>
+          </div>
+        </div>
+      </article>
+      <noscript><p>开启 JavaScript 后，可以直接在本页试做示例题。下方仍可下载应用。</p></noscript>
+    </section>
+
+    <section class="wrap prep js-only" id="today" aria-labelledby="prep-title">
+      <div class="prep-intro">
+        <div class="eyebrow" id="prep-badge">备考体验 · 示例数据</div>
+        <h2 id="prep-title">考前能练完吗？</h2>
+        <p id="prep-description">拖动滑块，看看还差多少题。这里按每题 30 秒估算，App 会按你的题型用时和整篇材料重新安排。</p>
+        <div class="prep-tabs" role="group" aria-label="选择备考体验">
+          <i class="lens" aria-hidden="true"></i>
+          <button type="button" aria-controls="prep-plan" aria-pressed="true">考前推演</button>
+          <button type="button" aria-controls="prep-day" aria-pressed="false">今日备考</button>
+          <button type="button" aria-controls="prep-review" aria-pressed="false">复习分析</button>
+          <button type="button" aria-controls="prep-tools" aria-pressed="false">更多功能</button>
+        </div>
+      </div>
+      <div class="prep-panel">
+        <div id="prep-plan">
+          <div class="trial-summary" aria-live="polite" aria-atomic="true">
+            <div><h3>预计还差 60 题</h3><p class="trial-score"><b>420</b> / <span>480</span> 题</p></div>
+            <div class="trial-days">7 个学习日</div>
+          </div>
+          <div class="trial-line" aria-hidden="true"><i></i></div>
+          <div class="trial-input"><label for="prep-amount">待练题量</label><output for="prep-amount">480 题</output>
+            <input type="range" min="10" max="2000" step="10" value="480" id="prep-amount"></div>
+          <div class="trial-input"><label for="prep-days">剩余天数</label><output for="prep-days">7 天</output>
+            <input type="range" min="1" max="30" value="7" id="prep-days"></div>
+          <div class="trial-input"><label for="prep-minutes">每天可用</label><output for="prep-minutes">30 分钟</output>
+            <input type="range" min="1" max="180" value="30" id="prep-minutes"></div>
+          <div class="trial-actions">
+            <button type="button" aria-pressed="false" id="prep-off">空出一天</button>
+            <button type="button" id="prep-fit">调至每天 35 分钟</button>
+          </div>
+          <p class="prep-hint" role="status">每天多留 5 分钟，预计可以练完。</p>
+        </div>
+        <div id="prep-day" hidden>
+          <h3>本次可用时间</h3>
+          <div class="prep-caps" role="group" aria-label="本次可用时间">
+            <i class="lens" aria-hidden="true"></i>
+            <button type="button" aria-pressed="false" data-split="10,0,0">10 分钟</button>
+            <button type="button" aria-pressed="true" data-split="10,5,5">20 分钟</button>
+            <button type="button" aria-pressed="false" data-split="22,11,7">40 分钟</button>
+            <button type="button" aria-pressed="false" data-split="34,17,9">60 分钟</button>
+          </div>
+          <div class="prep-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div role="status" aria-atomic="true">
+            <ol class="prep-subjects">
+              <li data-seconds="30"><span>大学英语<small>明天考试</small></span><b></b></li>
+              <li data-seconds="60"><span>数据结构<small>距考试 2 天</small></span><b></b></li>
+              <li data-seconds="20"><span>近现代史<small>距考试 5 天</small></span><b></b></li>
+            </ol>
+            <p class="prep-hint"></p>
+          </div>
+        </div>
+        <div id="prep-review" hidden>
+          <div class="prep-scores">
+            <div>首次正确率<strong>64%</strong><small>答对 32 / 50 次</small></div>
+            <div>重复正确率<strong>85%</strong><small>答对 17 / 20 次</small></div>
+          </div>
+          <p class="prep-trap">数据结构 · 这道题曾 3 次误选同一项</p>
+          <h3 id="prep-question">哪种数据结构遵循先进先出原则？</h3>
+          <div class="prep-answers" role="group" aria-labelledby="prep-question">
+            <button type="button" aria-pressed="false">栈</button>
+            <button type="button" aria-pressed="false" data-right>队列</button>
+            <button type="button" aria-pressed="false">二叉树</button>
+          </div>
+          <p class="prep-hint" role="status">试答一次，不计入学习记录。</p>
+        </div>
+        <div id="prep-tools" hidden>
+          <dl>
+            <dt>多组进度</dt>
+            <dd>同一题库切换练习也能保留草稿。其他题组保存在本机，练习、背题、复测和模考分开计时。</dd>
+            <dt>考前最后一页</dt>
+            <dd>把常错题、存疑题和薄弱考点集中起来。先遮住答案回想，再用同考点的另一道原题复测。</dd>
+            <dt>英语专项</dt>
+            <dd>回到原文定位证据句，点词收藏。用离线朗读或本机录音逐句精听，听写后对照漏词和拼写。</dd>
+            <dt>背题与复测</dt>
+            <dd>定时背题可按题自动调整时长，难题可以加时。设备装有离线语音时还可朗读。</dd>
+            <dt>按自己的习惯练</dt>
+            <dd>练习时先隐藏选项，部分题目也能打乱选项。可开启专注模式，自定底栏的操作顺序。</dd>
+            <dt>导入与题库广场</dt>
+            <dd>导入前对照原题检查疑点。广场题库可评分、收藏和反馈，订阅后能看到修订提醒。</dd>
+            <dt>按需同步</dt>
+            <dd>考试计划、复习卡、存疑标记和背题设置可分别选择。自选同步和广场新功能需登录并连接新版服务器。</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="preview" class="preview" aria-labelledby="preview-heading">
+      <div class="wrap preview-in">
+        <div class="preview-copy">
+          <div class="eyebrow">界面预览</div>
+          <h2 id="preview-heading">从导入到复习</h2>
+          <div class="tour" role="group" aria-label="选择预览画面">
+            <i class="lens" aria-hidden="true"></i>
+            <button class="tour-item" aria-pressed="true" data-shot="import" data-label="导入" aria-label="导入资料，建好自己的题库" type="button" aria-controls="screen"><span class="no"><svg class="line" aria-hidden="true"><use href="#folder"/></svg></span><span><strong>导入资料，建好自己的题库</strong><span class="summary">按章节或逐题勾选，对照原题号和出处核对答案。阅读、听力等共用材料的题会整组选中。</span></span></button>
+            <button class="tour-item" aria-pressed="false" data-shot="banks" data-label="题库" aria-label="题库更新，哪些题影响我？" type="button" aria-controls="screen"><span class="no"><svg class="line" aria-hidden="true"><use href="#books"/></svg></span><span><strong>题库更新，哪些题影响我？</strong><span class="summary">更新前选「只看影响我的题」，优先对照有笔记、收藏或错题记录的题目，确认后再更新。</span></span></button>
+            <button class="tour-item" aria-pressed="false" data-shot="answer" data-label="答题" aria-label="答错、漏答，分开复习" type="button" aria-controls="screen"><span class="no"><svg class="line" aria-hidden="true"><use href="#check"/></svg></span><span><strong>答错、漏答，分开复习</strong><span class="summary">没答完的题可以补练。答错后能标记错因，冲刺时答错或存疑的题，第二天再试一次。</span></span></button>
+            <button class="tour-item" aria-pressed="false" data-shot="stats" data-label="统计" aria-label="按失分点来一组短练" type="button" aria-controls="screen"><span class="no"><svg class="line" aria-hidden="true"><use href="#chart"/></svg></span><span><strong>按失分点来一组短练</strong><span class="summary">保存组卷模板，下次沿用题型、题量和时长。交卷后从报告选知识点短练，原成绩保留。</span></span></button>
+          </div>
+          <p class="tour-note"></p>
+        </div>
+        <div class="viewer" id="screen" data-active="import">
+          <div class="rings" aria-hidden="true"></div>
+          <button class="screen-control prev" type="button" aria-label="上一张界面"><svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+          <button class="screen-control next" type="button" aria-label="下一张界面"><svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+          <div class="device preview-phone">
+            <div class="glass">
+              <div class="system" aria-hidden="true"><span>10:08</span><i></i><svg viewBox="0 0 60 14"><use href="#signal"/></svg></div>
+              <picture class="screen-image"><source media="(prefers-color-scheme: dark)" srcset="/tishuashua/assets/import-dark.webp"><img src="/tishuashua/assets/import.webp" alt="导入题库界面，可从文件、粘贴文本、AI 识别或分享码导入" width="975" height="2000" loading="lazy" decoding="async"></picture>
+              <div class="chin"></div>
+            </div>
+            <button type="button" class="open-screen js-only" aria-label="放大查看当前界面" aria-haspopup="dialog" data-zoom="active"></button>
+          </div>
+          <button type="button" class="expand js-only frost" aria-label="放大查看当前界面" aria-haspopup="dialog"><svg class="line" aria-hidden="true"><use href="#expand"/></svg></button>
+          <span class="sr" aria-live="polite" id="shot-name"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap changelog" id="changes" aria-labelledby="changes-title">
+      <div class="log-intro">
+        <span>Android · <span data-version>v3.6.0</span></span>
+        <h2 id="changes-title">更新记录</h2>
+        <p id="release-overview">同一题库可保留多组练习，切换题组时保留原题序和未提交的答案。统计页将本机的练习、背题、复测和模考用时分开显示。</p>
+        <p><span data-version>v3.6.0</span> <span data-policy>为强制更新。</span>请在原手机上直接覆盖安装，不要卸载、清除应用数据或清空错题本。</p>
+        <a href="#download" class="text-link">前往下载 <svg class="line" aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+      <div class="version-list">
+        <!-- history:start -->
+        <details class="history-entry"><summary><span>v3.6.0</span>考前推演、考点复习与英语专项</summary>
+          <ul>
+        <li>同一题库可保留多组练习，切换题组时保留原题序和未提交的答案。统计页将本机的练习、背题、复测和模考用时分开显示。</li>
+        <li>考前推演按剩余天数、每天可用时间和整篇材料估算能练完多少题。可预留休息日，保存后按进度重排每天的任务。</li>
+        <li>考点复习会按已有知识点和题目内容归纳、合并重复考点，支持查看原题和对比易混内容。</li>
+        <li>同考点换题优先挑没练过的另一题。先回想，再展开选项，复测结果单独保留，不改正式成绩和错题本。</li>
+        <li>「考前最后一页」集中整理反复错题、存疑题和薄弱考点，可遮住答案快速复习。</li>
+        <li>英语专项支持定位阅读证据句、收藏生词、听写核对和逐句精听。系统朗读需要可用的离线语音。</li>
+        <li>包含今日备考、定时背题、无提示复测、随机练习按题型分组及新版题库广场。请直接覆盖安装，保留应用数据和错题本。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v3.0.1</span>随机练习按题型分组（体验版）</summary>
+          <ul>
+        <li>随机练习先按所选数量抽题，再把单选、多选、判断等同类题排在一起。每组内保留随机顺序，材料小题按原顺序显示。</li>
+        <li>随机练习的答题卡按题型标出题号范围。之前未完成的练习仍按原题序继续，顺序练习、背题和模考保持原样。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v3.0.0</span>今日备考与记忆复测（体验版）</summary>
+          <ul>
+        <li>首页新增「今日备考」。按考试日期、已练时间和题目用时分配多科任务。临时只有十分钟，也可以重新安排，原计划保持不变。</li>
+        <li>背题可以把难题留到「稍后再背」，再做一次无提示复测。复测单独记录，不改变正式成绩、错题和学习进度。</li>
+        <li>定时背题支持按题目调整时长，可给当前题延时。装有离线语音的设备可以朗读题目。普通练习可先藏选项，或对合适的题目打乱选项。</li>
+        <li>学习统计分开显示首次与重复正确率，可查看反复误选的选项。标记存疑的题连续答对两次后会安排隔日抽查。</li>
+        <li>专注答题可以收起干扰，底部常用操作可排序或隐藏。新增「今日备考」桌面小组件，学习摘要可选开启。</li>
+        <li>导入预检按疑点定位跳号、选项异常、疑似错答和重复题。支持对照原文与修正后复检。诊断摘要默认关闭，需要本人预览确认才发送。</li>
+        <li>云端可自选同步考试计划、复习卡、存疑标记和背题定时。广场支持收藏、评价、订阅和问题反馈。这些功能需要配套新版服务器。</li>
+        <li>请直接覆盖安装，保留原 App 和学习记录。不要卸载、清除应用数据或清空错题本。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.5.2</span>定时背题与刷题体验升级</summary>
+          <ul>
+        <li>背题模式新增「定时」。每题可设 1 至 3600 秒，时间到自动切到下一题，也可以单独给难题多留时间。</li>
+        <li>随时暂停或继续。开启「先背后看」后，最后三分之一的时间自动显示答案。打开笔记、题目列表或切到后台时暂停，末题停留，不自动结束。</li>
+        <li>首页优先续考或续练。题库可按名称、说明和练习状态筛选，轻点当前底部标签可以回到顶部。</li>
+        <li>答题时标明已选、误选和正确答案，判题后方便对照解析。考试显示草稿保存状态，错题本可查看各状态数量和编辑错因。</li>
+        <li>在「我的」搜索字号、夜间、备份等设置。优化弹层手势、深色与小屏布局，旧版安装公告标注为往期更新。</li>
+        <li>请直接覆盖安装，保留原 App 和学习记录，不要卸载、清除应用数据或清空错题本。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.5.0</span>逐题对照与个人影响</summary>
+          <ul>
+        <li>题库更新前可以逐题对照新版和本机版，查看题干、选项、答案、解析等变化。</li>
+        <li>切到“影响我”，只看和自己有关的变动。优先显示有笔记、收藏或真错记录的题，也能核对存疑和已练题。</li>
+        <li>无法匹配的旧题保留在本机，可从待处理清单继续查看。预览不算下载，只有确认后才更新，原有学习记录随可匹配的题目保留。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.4.0</span>命名组卷与考后专练</summary>
+          <ul>
+        <li>按题库保存多套组卷方案，可按比例混合未练题与真错题，并排除最近几套已交试卷。题量不足时提示缺口。</li>
+        <li>同一材料下的小题整组选入。自定义题量、分值和考试时间，组卷条件由你调整。</li>
+        <li>交卷后按知识点查看丢分并发起短练。真错、未答与当前存疑分开统计，重复交卷只保留一次结果。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.3.0</span>按章节导入与过程预览</summary>
+          <ul>
+        <li>导入大题库时可以按章节或逐题勾选，阅读、听力、完形和选词题共用的材料会一并选中。</li>
+        <li>长文件识别过程中逐步显示样本，可取消。预检可核对来源位置、原题号、缺失答案和同题异答。</li>
+        <li>勾选批次支持一次撤销新增和覆盖。题目已有新记录时会阻止撤销，保留现有学习资料。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.2.0</span>换机迁移与单题恢复</summary>
+          <ul>
+        <li>在「我的」打开离线换机，可选择带上自建和本机导入题库、配图与原始听力文件。文件含个人学习资料，请私下保管。</li>
+        <li>恢复前先预览题库匹配、冲突和可迁移内容。考试计划、分组、存疑、复习卡、隔夜复测、草稿与考试记录按新题号对应，已有数据优先保留。</li>
+        <li>访客可带走错题、作答、收藏和笔记。已登录账号的这些资料仍走学习同步，换机前请先同步。广场题库请登录原账号重新下载。</li>
+        <li>误删单道题可从数据检查与回收站找回。未交卷期间保留相关题目，恢复单题不再丢失原错次、笔记和收藏。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.1.0</span>隔夜复测与错因专项</summary>
+          <ul>
+        <li>首页和桌面小组件的 5 分钟快练统一选科，优先最近考试，也能手动切换。今日计划会扣除已经用掉的有效答题时间。</li>
+        <li>答错后可标记审题失误、概念不清、记忆混淆或计算错误。错题本支持按错因筛选和专项重练，改标签不改成绩。</li>
+        <li>冲刺结束后，错题和存疑题去重保存到本机，次日可无提示复测。未交答案留待下次，复测答错的题明天再练。</li>
+        <li>同步结果会分别显示已上传、待上传和等待匹配的记录，可从提醒进入题库恢复。</li>
+        <li>检查更新会标出当前构建和目标构建，区分同版本修订和必须安装的更新。以上包含原计划 2.0.1 的修复。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v2.0.0</span>个人考试季</summary>
+          <ul>
+        <li>旧版 Android 联网收到强制更新后，请点「下载安装包」或从官网直接覆盖安装。不要卸载、清除应用数据或清空错题本。旧电脑版已停止服务，本机数据保留。</li>
+        <li>首页新增「我的考试季」。设好各科日期、复习天数和每天可用时间，可以按轻重缓急安排练习，考完后归档。</li>
+        <li>从桌面小组件或首页开始 5 分钟快练。题库支持分段续刷和考前冲刺，按自定题量分组，阅读和完形保留整篇。阅读设置可开启单手模式。</li>
+        <li>错题本先加载 30 道摘要。点「作答记录」可回看当时的选择和参考答案。答对但没有把握也能单独标为「存疑」，还可开启跨天复习。</li>
+        <li>模拟考试会提示每题平均用时过短。答题卡可以单独检查未答、部分作答、存疑和改过的题。未完成依旧可补练，不计入错题。</li>
+        <li>题库广场支持按题型、更新时间筛选。登录后可先试做 3 题，试做不计入练习统计和下载量。</li>
+        <li>可从系统分享接收文档和图片，也能拍照、裁边、排序和标注答案页。支持手动录题或确认后交给自配的视觉模型识别。题干与选项配图仅存本机。</li>
+        <li>英语精读可以点选原句中的生词，生成语境填空卡。听力录音支持按题标记区间、循环和倍速，附原文时可逐句听写。</li>
+        <li>新增口袋复习卡、易混题对照、采分点自评和代码推演。可离线翻卡、选择后导出。卡片、存疑标记和备考计划仅保存在当前设备。</li>
+        <li>AI 讲题可对照自己选取的材料核对引文。发送前先预览，使用自配模型服务可能产生费用，不影响题库答案与成绩。</li>
+        <li>在「我的」打开「数据检查与回收站」，可以核对备份和待同步记录、找回误删题库、恢复导入前被覆盖的题目内容。</li>
+        <li>新增软件反馈预览和离线更新记录，修复旧版强制升级后首次离线打开的兼容问题。已安装 2.0.0 的用户可继续使用。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.8.3</span>错题修复与未完成补练</summary>
+          <ul>
+        <li>本次为强制更新。请直接覆盖安装，保留本机题库和学习记录。</li>
+        <li>修复提前交卷或超时交卷时，未作答的题被误记为错题的问题。未完成的题仍按卷面计零分，可单独补练。</li>
+        <li>首次启动会自动清理可确认的历史误收，保留真实错题、原始作答、考试成绩、笔记和收藏，无需手动清空错题本。</li>
+        <li>考试报告分开显示答对、答错和未完成的题数。正确率只统计已判分的题，整卷得分保持不变。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.8.2</span>自由组卷</summary>
+          <ul>
+        <li>本次为强制更新。请直接覆盖安装，保留本机题库和学习记录。</li>
+        <li>模拟考试新增自由组卷。选好题库后，可多选章节，从全库、错题、收藏或未做题中抽题。</li>
+        <li>支持分别设置各题型的题量和每题分值，自定考试时长和排列顺序。开始前即可查看题量、总分和时长。</li>
+        <li>在同一题库点“用上次方案”可重新抽题。想接着答原来的试卷，请在首页点“继续考试”。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.8.1</span>公告中心与题库修订</summary>
+          <ul>
+        <li>本次为强制更新。请直接覆盖安装，保留本机题库与学习记录。</li>
+        <li>首页新增公告提醒，可在“我的”中查看考试安排、服务维护和更新说明。</li>
+        <li>公告支持已读标记和有效期。答题时不弹窗，回到首页再查看。</li>
+        <li>广场题库可通过管理后台编辑和发布，已有副本可在 App 中核对更新。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.8.0</span>换机恢复与题目纠错</summary>
+          <ul>
+        <li>本次为强制更新，请直接覆盖安装，保留本机题库和学习记录。</li>
+        <li>账号管理可以查看登录设备、修改设备名称，并让其他设备退出。</li>
+        <li>广场题目可以提交纠错。管理员审核通过后，已下载的用户可查看改动并更新原题库。</li>
+        <li>可逐个题库开启私有备份，换设备后一次恢复云端题库。个人笔记和学习进度仍按账号单独同步。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.7.2</span>登录设备管理</summary>
+          <ul>
+        <li>本次为强制更新。请直接覆盖安装，保留本机题库和学习记录。</li>
+        <li>每个账号最多同时登录 3 台设备，其中最多 2 台手机。平板和电脑只计入设备总数。</li>
+        <li>第 3 台手机登录时，最早登录的手机会退出。仅超出设备总数时，最早登录的设备会退出。</li>
+        <li>退出后，本机学习记录仍会保留。重新登录同一账号即可继续学习。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.7.1</span>英语材料适配与必要更新</summary>
+          <ul>
+        <li>本次为必要更新。请直接覆盖安装，更新后再使用登录、学习同步和题库广场。</li>
+        <li>支持带模块、教材页码和原题号的英语试卷。听力可选本地录音，选词支持 15 选 10，翻译支持交卷后自评。</li>
+        <li>英语 60 分卷可选阅读篇目，附录单独练习。下载的广场题库在退出登录后隐藏。</li>
+        <li>后续必要更新会在应用内提示，关闭普通更新提醒不影响必要更新。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.7.0</span>英语套卷与登录后访问广场</summary>
+          <ul>
+        <li>兼容带模块、教材页码和原题号的英语试卷，支持听力、仔细阅读、15 选 10 和段落翻译。</li>
+        <li>可选择本地听力录音，按原题号对照材料，译文支持自评。</li>
+        <li>符合题型和题数的英语题库可按 60 分卷模式组卷，阅读两篇选一，附录分开练。</li>
+        <li>登录后才能浏览、搜索和下载广场题库。新版广场副本退出后隐藏，重新登录即可继续使用。</li>
+          </ul>
+        </details>
+        <details class="history-entry"><summary><span>v0.6.0</span>背题模式与英语专项</summary>
+          <ul>
+        <li>新增背题模式，可先背后看，和普通练习分别记住进度。</li>
+        <li>新增阅读理解、选词填空、完形填空，导入页可试用英语示例。</li>
+        <li>广场支持课程简称、多词检索、章节与知识点搜索。</li>
+        <li>在「我的」里检查更新，Android 可开启后台通知。</li>
+        <li>站主可以查看成员的学习统计、云题库用量与邀请记录。</li>
+          </ul>
+        </details>
+        <!-- history:end -->
+      </div>
+    </section>
+    <section id="faq" class="wrap faq" aria-labelledby="faq-heading">
+      <div>
+        <h2 id="faq-heading">常见问题</h2>
+        <a class="text-link" href="/tishuashua/notices/" target="_blank" rel="noopener">查看最新公告<svg class="line" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>没有账号，也可以刷题吗？</summary>
+          <p>可以。在题刷刷首页点「导入」，选择「文件」后新建题库，就能在本机离线练习、背题和模拟考试。背题默认手动翻题，也可设置每题 1 至 3600 秒，随时暂停或继续。题库广场、云端备份和多设备同步需要登录。<br><a class="text-link" href="/tishuashua/import-guide.html#examples">用 12 道示例题试导入，核对答案<svg class="line" aria-hidden="true"><use href="#chevron"/></svg></a></p>
+        </details>
+        <details>
+          <summary>怎样导入 Word、Excel 或 PDF 试题？</summary>
+          <p>在首页点「导入」，选择文件后按章节或逐题勾选，对照原题号与出处核对答案。同一篇材料下的小题会一起选中。支持 DOCX、XLSX、XLSM、CSV、TSV、TXT、Markdown 和带文字层的 PDF，单个文件最大 40 MB。Excel 读取第一张工作表。旧版 DOC 请另存为 DOCX。扫描件可转为图片后使用「拍照收题」，也可先转为文字。<br><a class="text-link" href="/tishuashua/import-guide.html">查看导入教程和示例题库<svg class="line" aria-hidden="true"><use href="#chevron"/></svg></a></p>
+        </details>
+        <details>
+          <summary>如何注册账号，使用题库广场？</summary>
+          <p>请向管理员领取邀请码，在「我的」中选择「登录或注册」。邀请码只能注册一次，有效期以管理员签发时为准。登录后才能浏览、搜索和使用广场题库。个人云端备份默认私有，只有主动发布的题库才会出现在广场。</p>
+        </details>
+        <details>
+          <summary>换手机后，题库、错题和笔记怎么找回来？</summary>
+          <p>已登录用户先备份题库、同步学习记录。在新手机登录同一账号，从「云题库」的「换机恢复」找回题库，再同步错题、收藏和笔记。广场题库请重新下载。</p>
+          <p>本机的计划、存疑标记和草稿可通过「我的」里的「离线换机」带走，也可选自建或导入的题库。访客还能带上错题和笔记。请私下传输文件，恢复前先预览匹配结果。</p>
+        </details>
+        <details>
+          <summary>一个账号可以登录几台设备？</summary>
+          <p>最多同时登录 3 台设备，其中最多 2 台手机。第 3 台手机登录时，最早登录的手机会退出。仅超过设备总数时，最早登录的设备会退出。</p>
+        </details>
+        <details>
+          <summary>支持哪些系统？旧版本怎么更新？</summary>
+          <p>支持 Android 7.0 及以上的 ARM64 设备。使用 v0.8.3 等旧版时，如收到更新提示，可点弹窗里的「下载安装包」。也可在本页下载 APK，按系统提示直接覆盖安装。请勿卸载、清除应用数据或清空错题本。</p>
+        </details>
+        <details id="windows">
+          <summary>Windows 版已停止服务，怎样找回学习记录？</summary>
+          <p>题刷刷目前仅提供 Android 版，没有电脑安装包。请保留电脑上的题库和学习数据。在 Android 手机登录原账号，可恢复已备份的题库和已同步的学习记录。仅保存在电脑上的内容无法从云端恢复。</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="download" class="download" aria-labelledby="download-heading">
+      <div class="wrap download-in">
+        <img class="download-logo" src="/tishuashua/assets/orbit.webp" width="96" height="96" alt="" loading="lazy">
+        <h2 id="download-heading">下载题刷刷安卓版</h2>
+        <button type="button" class="text-link js-only" data-popup="release" aria-haspopup="dialog"><span data-version>v3.6.0</span><span class="sep">·</span>更新内容与安装包校验<svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+        <div class="actions">
+            <a href="/tishuashua/releases/27/android.apk" class="action blue" data-system="android" download><svg aria-hidden="true"><use href="#android"/></svg>Android 下载</a>
+            <button type="button" class="action qr-trigger js-only" data-popup="scan" aria-haspopup="dialog" aria-label="手机扫码下载" title="手机扫码下载"><svg aria-hidden="true"><use href="#qr"/></svg></button>
+          </div>
+        <p class="requires">Android 7.0 及以上 · ARM64 · <span data-size="android">4.95 MB</span><br>v0.8.3 和 v2.0 用户可在本页下载安装包，一次升级到 <span data-version>v3.6.0</span>。<br>直接覆盖安装，切勿卸载、清除应用数据或清空错题本。<br><a class="text-link" href="#windows">Windows 版停服与数据恢复说明</a></p>
+        <p class="embedded" id="browser-help" hidden>如果无法下载安装包，请点右上角菜单，选择在浏览器中打开。</p>
+        <p class="release-warning" id="version-warning" role="status" hidden>暂时无法检查最新版本，当前提供已核实的 <span data-version>v3.6.0</span> 安装包。<button type="button" class="text-link" id="refresh">重新检查</button></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bottom">
+      <a class="brand" href="#home"><img src="/tishuashua/assets/orbit.webp" width="36" height="36" alt="" loading="lazy">题刷刷</a>
+      <a href="/tishuashua/import-guide.html">题库导入教程</a>
+      <a href="#changes">更新记录</a>
+      <a href="/tishuashua/notices/">公告中心</a>
+      <a href="/tishuashua/admin/" rel="nofollow">管理后台</a>
+      <a href="#home">回到顶部</a>
+    </div>
+  </footer>
+
+  <dialog id="study" aria-labelledby="study-title" aria-describedby="study-tip">
+    <div class="study-surface features">
+      <div class="study-head">
+        <button type="button" class="study-back frost" data-close aria-label="退出全屏试做"><svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+        <div><h2 id="study-title">顺序练习</h2><p id="study-tip">示例题不计入学习记录</p></div>
+        <button type="button" id="study-size" class="frost" aria-label="加大试题字号" aria-pressed="false"><span aria-hidden="true">A<span>大</span></span></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="memo-dialog" aria-labelledby="memo-title" aria-describedby="memo-hint">
+    <form class="panel" id="memo-form" novalidate>
+      <div class="grip" aria-hidden="true"></div>
+      <button type="button" class="exit" data-close aria-label="关闭定时设置"><svg class="line" aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="memo-title">定时背题</h2>
+      <p id="memo-hint">到点自动翻题，停在最后一题。</p>
+      <div class="memo-duration">
+        <label for="memo-interval">每题时长</label>
+        <div><input type="number" id="memo-interval" min="1" max="3600" step="1" value="10" required inputmode="numeric" enterkeyhint="done" aria-describedby="memo-limit" aria-label="每题时长，单位秒">秒</div>
+      </div>
+      <div class="memo-presets" role="group" aria-label="常用时长">
+        <button type="button" data-seconds="5" aria-pressed="false">5 秒</button>
+        <button type="button" data-seconds="10" aria-pressed="true">10 秒</button>
+        <button type="button" data-seconds="15" aria-pressed="false">15 秒</button>
+        <button type="button" data-seconds="30" aria-pressed="false">30 秒</button>
+        <button type="button" data-seconds="60" aria-pressed="false">60 秒</button>
+      </div>
+      <p id="memo-limit" role="status">可输入 1 至 3600 之间的整数。</p>
+      <div class="motion-setting">
+        <div><label for="memo-cover">先背后看</label><p id="memo-cover-tip">最后三分之一的时间显示答案。</p></div>
+        <button id="memo-cover" type="button" role="switch" aria-checked="true" aria-label="先背后看" aria-describedby="memo-cover-tip"></button>
+      </div>
+      <button type="submit" id="memo-start" class="action blue">开始定时</button>
+      <button type="button" id="memo-stop" class="plain" hidden>改为手动翻题</button>
+    </form>
+  </dialog>
+  <dialog id="scan" aria-labelledby="scan-title">
+    <div class="panel center">
+      <div class="grip" aria-hidden="true"></div>
+      <button type="button" class="exit" data-close aria-label="关闭"><svg class="line" aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="scan-title">手机扫码下载</h2>
+      <p>用手机相机扫码，打开题刷刷下载页。</p>
+      <img class="qr" width="246" height="246" loading="lazy" src="/tishuashua/assets/qr.svg" alt="题刷刷下载页二维码">
+      <button class="action pale" type="button" data-copy="address"><svg class="line" aria-hidden="true"><use href="#copy"/></svg>复制下载页链接</button>
+      <a id="address" class="address" href="https://akun.uno/tishuashua#download">https://akun.uno/tishuashua#download</a>
+      <div class="copy-state" role="status"></div>
+    </div>
+  </dialog>
+  <dialog id="release" aria-labelledby="release-title">
+    <div class="panel">
+      <div class="grip" aria-hidden="true"></div>
+      <button type="button" class="exit" data-close aria-label="关闭"><svg class="line" aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="release-title">题刷刷 <span data-version>v3.6.0</span></h2>
+      <p><time id="published">2026-12-30</time> 发布 · 本次<span data-policy>为强制更新。</span>请直接覆盖安装。</p>
+      <ul id="notes">
+        <li>同一题库可保留多组练习，切换题组时保留原题序和未提交的答案。统计页将本机的练习、背题、复测和模考用时分开显示。</li>
+        <li>考前推演按剩余天数、每天可用时间和整篇材料估算能练完多少题。可预留休息日，保存后按进度重排每天的任务。</li>
+        <li>考点复习会按已有知识点和题目内容归纳、合并重复考点，支持查看原题和对比易混内容。</li>
+        <li>同考点换题优先挑没练过的另一题。先回想，再展开选项，复测结果单独保留，不改正式成绩和错题本。</li>
+        <li>「考前最后一页」集中整理反复错题、存疑题和薄弱考点，可遮住答案快速复习。</li>
+        <li>英语专项支持定位阅读证据句、收藏生词、听写核对和逐句精听。系统朗读需要可用的离线语音。</li>
+        <li>包含今日备考、定时背题、无提示复测、随机练习按题型分组及新版题库广场。请直接覆盖安装，保留应用数据和错题本。</li>
+      </ul>
+      <a class="text-link history-link" href="#changes" data-close>全部版本的更新记录 <svg class="line" aria-hidden="true"><use href="#chevron"/></svg></a>
+      <details class="hashes">
+        <summary>查看安装包 SHA-256 校验值</summary>
+        <div><b>Android APK · <span data-size="android">4.95 MB</span></b><button type="button" data-copy="hash-android" aria-label="复制 Android 校验值">复制</button></div>
+        <code id="hash-android">9f0f94e548f5924d9f06bde722cb48fada0f35aa02dd2a72d2eefd54034cdbe2</code>
+      </details>
+      <div class="copy-state" role="status"></div>
+      <a href="#download" class="action blue" data-close>前往下载</a>
+    </div>
+  </dialog>
+  <dialog id="appearance" aria-labelledby="appearance-title">
+    <div class="panel">
+      <div class="grip" aria-hidden="true"></div>
+      <button type="button" class="exit" data-close aria-label="关闭"><svg class="line" aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="appearance-title">外观与动效</h2>
+      <div class="looks" role="group" aria-label="选择网站外观">
+        <button type="button" data-look="system" aria-pressed="true"><span class="sample" aria-hidden="true"><i></i><i></i><i></i><b><svg class="line" aria-hidden="true"><use href="#check"/></svg></b></span>跟随系统</button>
+        <button type="button" data-look="light" aria-pressed="false"><span class="sample" aria-hidden="true"><i></i><i></i><i></i><b><svg class="line" aria-hidden="true"><use href="#check"/></svg></b></span>浅色</button>
+        <button type="button" data-look="dark" aria-pressed="false"><span class="sample" aria-hidden="true"><i></i><i></i><i></i><b><svg class="line" aria-hidden="true"><use href="#check"/></svg></b></span>深色</button>
+      </div>
+      <div class="motion-setting">
+        <div><label for="reduce">减少动态效果</label><p id="motion-info">关闭大幅移动和回弹动画。</p></div>
+        <button id="reduce" type="button" role="switch" aria-checked="false" aria-label="减少动态效果" aria-describedby="motion-info"></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-label="放大查看应用界面">
+    <div class="zoom-box">
+      <div class="zoom-head"><span id="zoom-title" aria-live="polite"></span>
+        <button type="button" class="exit" data-close aria-label="关闭大图"><svg class="line" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <button type="button" class="screen-control prev" aria-label="上一张大图"><svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+      <div class="zoom-clip" id="zoom-clip"></div>
+      <button type="button" class="screen-control next" aria-label="下一张大图"><svg class="line" aria-hidden="true"><use href="#chevron"/></svg></button>
+      <div class="pips" role="group" aria-label="选择大图"></div>
+    </div>
+  </dialog>
+</body>
+</html>

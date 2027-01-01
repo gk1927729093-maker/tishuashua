@@ -1,0 +1,13 @@
+﻿题型,材料,题干,选项A,选项B,选项C,选项D,词库,答案,解析,章节,知识点
+单选,,哪种数据结构遵循先进先出原则？,栈,队列,集合,二叉树,,B,队列在队尾插入、队首删除。栈只在栈顶进行插入和删除。,数据结构,栈与队列
+多选,,以下哪些场景适合用栈记录操作顺序？,撤销最近一次编辑,按到达顺序排队,检查括号配对,从一摞书的顶部取书,,ACD,最后加入的元素最先取出，排队则适合用队列。,数据结构,栈与队列
+单选,,小明依次把书本摞在桌上，再从最上面开始取书。这种操作符合哪种结构的特点？,队列,栈,无向图,集合,,B,最后放上去的书最先取出，符合栈的后进先出原则。,数据结构,栈与队列
+判断,,在一棵非空二叉树中，先序遍历首先访问根节点。,,,,,,对,访问次序为根节点、左子树、右子树。,数据结构,树的遍历
+单选,,有三个节点的二叉树，根为甲，左、右孩子分别为乙、丙。它的中序遍历结果是哪个？,甲乙丙,乙甲丙,乙丙甲,丙甲乙,,B,中序遍历先访问左子树，再访问根，最后访问右子树。,数据结构,树的遍历
+多选,,顺序表按位置从 1 开始编号，当前有 5 个元素。以下哪些操作必须移动其余元素？,删除第 1 个,删除第 5 个,在第 2 个之前插入一个,访问第 3 个,,AC,删除首元素必须前移其余元素，中间插入需要向后移动部分元素。默认容量充足且维持原有次序。,数据结构,顺序表
+填空,,顺序表中有 6 个元素，删除第 2 个并保持顺序，需要移动 ____ 个元素。,,,,,,4,原来的第 3 至第 6 个元素各前移一位。,数据结构,顺序表
+判断,,向一个非空队列先后加入甲和乙，若只执行出队操作，乙会在甲之前出队。,,,,,,错,甲的入队时间更早，所以会在乙之前出队。,数据结构,栈与队列
+单选,,二叉树的哪一种遍历先访问根节点，再访问左、右子树？,中序,后序,先序,逆序,,C,先序遍历的顺序是根节点、左子树、右子树。,数据结构,树的遍历
+阅读理解,"On a quiet Saturday, Maya walked to the library. She borrowed a book about ocean life for her science project. Later, she wrote a short report on whales.",Why did Maya borrow a book?,For her science project.,For her cousin.,For a school trip.,For a friend.,,A,原文依据为 “She borrowed a book about ocean life for her science project.”,大学英语,阅读细节
+阅读理解,"On a quiet Saturday, Maya walked to the library. She borrowed a book about ocean life for her science project. Later, she wrote a short report on whales.",What was her report about?,Whales.,Trees.,Books.,Libraries.,,A,"原文依据为 “Later, she wrote a short report on whales.”",大学英语,阅读细节
+选词填空,,Maya drew a map of the ___. She used a blue pencil to ___ the route and wrote a short ___ below the map.,,,,,note|coast|mark|swim|slowly,B;C;A,依次为 coast、mark、note，分别表示海岸、标注和说明。,大学英语,选词填空
