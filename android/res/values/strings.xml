@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">题刷刷</string>
+    <string name="today_default">今日备考</string>
+    <string name="today_hint">在「我的」开启桌面学习摘要</string>
+    <string name="today_refresh">轻点刷新今天的安排</string>
+</resources>

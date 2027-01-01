@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#EDF4FF</color>
+    <color name="navigation">#F4F6FA</color>
+    <color name="primary">#1467F7</color>
+    <color name="ink">#151923</color>
+    <color name="secondary">#626F85</color>
+</resources>
